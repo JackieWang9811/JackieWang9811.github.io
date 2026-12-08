@@ -154,11 +154,14 @@ S&sup2;M-Former: Spiking Symmetric Mixing Branchformer for Brain Auditory Attent
 
 📖 **Co-authored Publications**
 
+- <span style="display:inline-block; background-color:#00369F; color:#fff; padding:0px 7px; margin-right:5px; font-size:13px;">AAAI 2027</span> [No One-Size-Fits-All: Context-Aware Neuronal Differentiation for Fully Spike-Driven LLM Conversion](https://openreview.net/forum?id=HYMD20mU78),
+ Sihang Guo, Chenlin Zhou, <ins>**Jiaqi Wang (3rd)**</ins>, Qingyan Meng, Zhengyu Ma
+
 - <span style="display:inline-block; background-color:#00369F; color:#fff; padding:0px 7px; margin-right:5px; font-size:13px;">AAAI 2026 Oral</span> [Spikingformer: A Key Foundation Model for Spiking Neural Networks](https://openreview.net/forum?id=SmZTeHYlCa&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DAAAI.org%2F2026%2FConference%2FAuthors%23your-submissions)),
  Chenlin Zhou, Liutao Yu, Zhaokun Zhou, Han Zhang, <ins>**Jiaqi Wang (5th)**</ins>, Zhengyu Ma, Huihui Zhou, Yonghong Tian
 
-- <span style="display:inline-block; background-color:#00369F; color:#fff; padding:0px 7px; margin-right:5px; font-size:13px;">Information Fusion 2026</span> [BrainCSD: A Hierarchical Consistency-Driven MoE Foundation Model for Unified Connectome Synthesis and Multitask Brain Trait Prediction](https://arxiv.org/abs/2511.05630),
- Xiongri Shen, <ins>**Jiaqi Wang (2nd)**</ins>, Yi Zhong, Zhenxi Song, Leilei Zhao, Liling Li, Yichen Wei, Lingyan Liang, Shuqiang Wang, Baiying Lei, Demao Deng, Zhiguo Zhang
+- <span style="display:inline-block; background-color:#00369F; color:#fff; padding:0px 7px; margin-right:5px; font-size:13px;">npj Digital Medicine 2026</span> [BrainCSD: a hierarchical consistency-driven MoE framework for connectome synthesis and multitask brain trait prediction](https://doi.org/10.1038/s41746-026-03237-6),
+ Xiongri Shen, <ins>**Jiaqi Wang (2nd)**</ins>, Zhenxi Song, Yi Zhong, Leilei Zhao, Liling Li, Yichen Wei, Lingyan Liang, Demao Deng, Kaiming Dong, Shuqiang Wang, Baiying Lei, Zhiguo Zhang
 
 - <span style="display:inline-block; background-color:#00369F; color:#fff; padding:0px 7px; margin-right:5px; font-size:13px;">Information Fusion 2026</span> [Pattern-Aware Diffusion Synthesis of fMRI/dMRI with Tissue and Microstructural Refinement](https://arxiv.org/abs/2511.04963),
  Xiongri Shen, <ins>**Jiaqi Wang (2nd)**</ins>, Yi Zhong, Zhenxi Song, Leilei Zhao, Yichen Wei, Lingyan Liang, Shuqiang Wang, Baiying Lei, Demao Deng, Zhiguo Zhang
