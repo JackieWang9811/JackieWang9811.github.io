@@ -16,7 +16,7 @@ lang: zh-CN
 
 你好！我是**王嘉琪**，英文名 Jackie，目前是[哈尔滨工业大学（深圳）](https://www.hitsz.edu.cn/)（HITSZ）与[鹏城实验室](https://www.pcl.ac.cn/)（PCL）联合培养的计算机科学与技术专业最后一年博士研究生，导师为[张治国教授](https://scholar.google.com/citations?hl=en&user=DAtNH6EAAAAJ&view_op=list_works&sortby=pubdate)和[马征宇教授](https://scholar.google.com/citations?hl=en&user=21SR930AAAAJ&view_op=list_works&sortby=pubdate)。
 
-我的研究关注类脑智能，尤其是面向端侧、轻量级、低功耗场景的神经网络模型，例如脉冲神经网络，以及它们在时序建模中的应用，包括语言认知、听觉认知和神经/语音信号解码。近期，我在字节跳动的实习研究也延伸到大规模推荐系统中的序列建模。代表性项目包括 [CET-MAE](https://github.com/JackieWang9811/CET-MAE)、[S<sup>2</sup>M-Former](https://github.com/JackieWang9811/S2M-Former)、[SpikeSCR](https://github.com/JackieWang9811/SpikeSCR) 和 [SpikCommander](https://github.com/JackieWang9811/SCommander)。我也是 [Awesome Spiking Neural Networks](https://github.com/zhouchenlin2096/Awesome-Spiking-Neural-Networks)（<span data-github-stars="zhouchenlin2096/Awesome-Spiking-Neural-Networks">823</span> stars）的发起人和第二贡献者。
+我的研究关注类脑智能，尤其是面向端侧、轻量级、低功耗场景的神经网络模型，例如脉冲神经网络，以及它们在时序建模中的应用，包括语言认知、听觉认知和神经/语音信号解码。近期，我在字节跳动的实习研究也延伸到大规模推荐系统中的序列建模。代表性项目包括 [CET-MAE](https://github.com/JackieWang9811/CET-MAE)、[S<sup>2</sup>M-Former](https://github.com/JackieWang9811/S2M-Former)、[SpikeSCR](https://github.com/JackieWang9811/SpikeSCR) 和 [SpikCommander](https://github.com/JackieWang9811/SCommander)。我也是 [Awesome Spiking Neural Networks](https://github.com/TheBrainLab/Awesome-Spiking-Neural-Networks)（<span data-github-stars="TheBrainLab/Awesome-Spiking-Neural-Networks">{{ site.data.profile_metrics.project_stars["TheBrainLab/Awesome-Spiking-Neural-Networks"] }}</span> stars）的发起人和第二贡献者。
 
 我参与撰写的 13 篇论文已发表或被录用，其中 5 篇由我担任第一作者。另有约 10 篇论文在投。
 
@@ -27,7 +27,7 @@ lang: zh-CN
 [GitHub](https://github.com/JackieWang9811){% if metrics.github_stars %} (<span data-profile-metric="github_stars">{{ metrics.github_stars }}</span> stars){% endif %} /
 [CSDN](https://blog.csdn.net/jq_98){% if metrics.csdn_views %} (<span data-profile-metric="csdn_views">{{ metrics.csdn_views }}</span> 访问){% endif %} / [CV](../assets/Jiaqi_Wang_CV.pdf)
 
-<script defer src="/assets/js/profile-metrics.js"></script>
+<script defer src="/assets/js/profile-metrics.js?v={{ site.time | date: '%s' }}"></script>
 
 **Email**: mhwjq1998@gmail.com; **WeChat**: JackieWang9811。欢迎通过邮件联系我。😊
 
@@ -57,7 +57,7 @@ lang: zh-CN
   <article class="project-card">
     <div class="project-card__top">
       <span class="project-card__venue">AAAI 2026</span>
-      <span class="project-card__stars">★ <span data-github-stars="JackieWang9811/SCommander">14</span></span>
+      <span class="project-card__stars">★ <span data-github-stars="JackieWang9811/SCommander">{{ site.data.profile_metrics.project_stars["JackieWang9811/SCommander"] }}</span></span>
     </div>
     <h3>SpikCommander</h3>
     <p>面向高效语音命令识别的高性能脉冲 Transformer。</p>
@@ -73,7 +73,7 @@ lang: zh-CN
   <article class="project-card">
     <div class="project-card__top">
       <span class="project-card__venue">NeurIPS 2025</span>
-      <span class="project-card__stars">★ <span data-github-stars="JackieWang9811/S2M-Former">7</span></span>
+      <span class="project-card__stars">★ <span data-github-stars="JackieWang9811/S2M-Former">{{ site.data.profile_metrics.project_stars["JackieWang9811/S2M-Former"] }}</span></span>
     </div>
     <h3>S<sup>2</sup>M-Former</h3>
     <p>用于脑听觉注意检测的脉冲对称混合 Branchformer。</p>
@@ -89,7 +89,7 @@ lang: zh-CN
   <article class="project-card">
     <div class="project-card__top">
       <span class="project-card__venue">Neural Networks</span>
-      <span class="project-card__stars">★ <span data-github-stars="JackieWang9811/SpikeSCR">7</span></span>
+      <span class="project-card__stars">★ <span data-github-stars="JackieWang9811/SpikeSCR">{{ site.data.profile_metrics.project_stars["JackieWang9811/SpikeSCR"] }}</span></span>
     </div>
     <h3>SpikeSCR</h3>
     <p>结合脉冲神经网络与课程蒸馏的高效语音命令识别方法。</p>
@@ -105,7 +105,7 @@ lang: zh-CN
   <article class="project-card">
     <div class="project-card__top">
       <span class="project-card__venue">ACL 2024</span>
-      <span class="project-card__stars">★ <span data-github-stars="JackieWang9811/CET-MAE">14</span></span>
+      <span class="project-card__stars">★ <span data-github-stars="JackieWang9811/CET-MAE">{{ site.data.profile_metrics.project_stars["JackieWang9811/CET-MAE"] }}</span></span>
     </div>
     <h3>CET-MAE</h3>
     <p>面向 EEG-to-Text 解码的对比式 EEG-文本掩码自编码预训练。</p>
@@ -176,8 +176,8 @@ lang: zh-CN
 ## 🔭 开源项目
 {: #open-source-projects .section-title }
 
-🧠 [Awesome Spiking Neural Networks](https://github.com/zhouchenlin2096/Awesome-Spiking-Neural-Networks)（<span data-github-stars="zhouchenlin2096/Awesome-Spiking-Neural-Networks">823</span> stars）<br>
-[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/zhouchenlin2096/Awesome-Spiking-Neural-Networks)
+🧠 [Awesome Spiking Neural Networks](https://github.com/TheBrainLab/Awesome-Spiking-Neural-Networks)（<span data-github-stars="TheBrainLab/Awesome-Spiking-Neural-Networks">{{ site.data.profile_metrics.project_stars["TheBrainLab/Awesome-Spiking-Neural-Networks"] }}</span> stars）<br>
+[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/TheBrainLab/Awesome-Spiking-Neural-Networks)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](http://makeapullrequest.com)
 
 我作为该项目发起人与第二贡献者，持续维护这个 SNN 论文、代码与资源列表；欢迎通过 pull request 补充尚未收录的 SNN 论文。

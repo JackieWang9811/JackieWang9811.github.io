@@ -19,7 +19,7 @@ redirect_from:
 
 Hi! I'm **Jiaqi Wang**. You can call me Jackie, which sounds like Jiaqi. I'm a last-year Ph.D. student in Computer Science and Technology jointly affiliated with the [Harbin Institute of Technology (Shenzhen)](https://www.hitsz.edu.cn/) (HITSZ) and the [Pengcheng Laboratory](https://www.pcl.ac.cn/) (PCL), advised by Prof. [Zhiguo Zhang](https://scholar.google.com/citations?hl=en&user=DAtNH6EAAAAJ&view_op=list_works&sortby=pubdate) and Prof. [Zhengyu Ma](https://scholar.google.com/citations?hl=en&user=21SR930AAAAJ&view_op=list_works&sortby=pubdate).
 
-My research focuses on brain-inspired intelligence, especially on-device, lightweight, and low-power neural models such as spiking neural networks, and their applications in temporal modeling, including language cognition, auditory cognition, and neural/speech signal decoding. More recently, my internship at ByteDance has extended my work to sequence modeling for large-scale recommendation systems. Representative projects include [CET-MAE](https://github.com/JackieWang9811/CET-MAE), [S<sup>2</sup>M-Former](https://github.com/JackieWang9811/S2M-Former), [SpikeSCR](https://github.com/JackieWang9811/SpikeSCR), and [SpikCommander](https://github.com/JackieWang9811/SCommander). I also initiated [Awesome Spiking Neural Networks](https://github.com/zhouchenlin2096/Awesome-Spiking-Neural-Networks) (<span data-github-stars="zhouchenlin2096/Awesome-Spiking-Neural-Networks">823</span> stars) and serve as its second contributor.
+My research focuses on brain-inspired intelligence, especially on-device, lightweight, and low-power neural models such as spiking neural networks, and their applications in temporal modeling, including language cognition, auditory cognition, and neural/speech signal decoding. More recently, my internship at ByteDance has extended my work to sequence modeling for large-scale recommendation systems. Representative projects include [CET-MAE](https://github.com/JackieWang9811/CET-MAE), [S<sup>2</sup>M-Former](https://github.com/JackieWang9811/S2M-Former), [SpikeSCR](https://github.com/JackieWang9811/SpikeSCR), and [SpikCommander](https://github.com/JackieWang9811/SCommander). I also initiated [Awesome Spiking Neural Networks](https://github.com/TheBrainLab/Awesome-Spiking-Neural-Networks) (<span data-github-stars="TheBrainLab/Awesome-Spiking-Neural-Networks">{{ site.data.profile_metrics.project_stars["TheBrainLab/Awesome-Spiking-Neural-Networks"] }}</span> stars) and serve as its second contributor.
 
 I have co-authored 13 published or accepted papers, including 5 as first author. About 10 more manuscripts are under review.
 
@@ -30,7 +30,7 @@ I received my M.Eng. degree in Control Science and Engineering from [Jilin Unive
 [GitHub](https://github.com/JackieWang9811){% if metrics.github_stars %} (<span data-profile-metric="github_stars">{{ metrics.github_stars }}</span> stars){% endif %} /
 [CSDN](https://blog.csdn.net/jq_98){% if metrics.csdn_views %} (<span data-profile-metric="csdn_views">{{ metrics.csdn_views }}</span> views){% endif %} / [CV](../assets/Jiaqi_Wang_CV.pdf)
 
-<script defer src="/assets/js/profile-metrics.js"></script>
+<script defer src="/assets/js/profile-metrics.js?v={{ site.time | date: '%s' }}"></script>
 
 **Email**: mhwjq1998@gmail.com; **WeChat**: JackieWang9811. Please feel free to email me. 😊
 
@@ -60,7 +60,7 @@ My research mainly focuses on:
   <article class="project-card">
     <div class="project-card__top">
       <span class="project-card__venue">AAAI 2026</span>
-      <span class="project-card__stars">★ <span data-github-stars="JackieWang9811/SCommander">14</span></span>
+      <span class="project-card__stars">★ <span data-github-stars="JackieWang9811/SCommander">{{ site.data.profile_metrics.project_stars["JackieWang9811/SCommander"] }}</span></span>
     </div>
     <h3>SpikCommander</h3>
     <p>High-performance spiking Transformer for efficient speech command recognition.</p>
@@ -76,7 +76,7 @@ My research mainly focuses on:
   <article class="project-card">
     <div class="project-card__top">
       <span class="project-card__venue">NeurIPS 2025</span>
-      <span class="project-card__stars">★ <span data-github-stars="JackieWang9811/S2M-Former">7</span></span>
+      <span class="project-card__stars">★ <span data-github-stars="JackieWang9811/S2M-Former">{{ site.data.profile_metrics.project_stars["JackieWang9811/S2M-Former"] }}</span></span>
     </div>
     <h3>S<sup>2</sup>M-Former</h3>
     <p>Spiking symmetric mixing Branchformer for brain auditory attention detection.</p>
@@ -92,7 +92,7 @@ My research mainly focuses on:
   <article class="project-card">
     <div class="project-card__top">
       <span class="project-card__venue">Neural Networks</span>
-      <span class="project-card__stars">★ <span data-github-stars="JackieWang9811/SpikeSCR">7</span></span>
+      <span class="project-card__stars">★ <span data-github-stars="JackieWang9811/SpikeSCR">{{ site.data.profile_metrics.project_stars["JackieWang9811/SpikeSCR"] }}</span></span>
     </div>
     <h3>SpikeSCR</h3>
     <p>Efficient speech command recognition with spiking neural networks and curriculum distillation.</p>
@@ -108,7 +108,7 @@ My research mainly focuses on:
   <article class="project-card">
     <div class="project-card__top">
       <span class="project-card__venue">ACL 2024</span>
-      <span class="project-card__stars">★ <span data-github-stars="JackieWang9811/CET-MAE">14</span></span>
+      <span class="project-card__stars">★ <span data-github-stars="JackieWang9811/CET-MAE">{{ site.data.profile_metrics.project_stars["JackieWang9811/CET-MAE"] }}</span></span>
     </div>
     <h3>CET-MAE</h3>
     <p>Contrastive EEG-text masked autoencoder for transferable EEG-to-text decoding representations.</p>
@@ -182,8 +182,8 @@ I have experience in reviewing for high-impact AI conferences and journals, incl
 ## 🔭 Open Source Projects
 {: #open-source-projects .section-title }
 
-🧠 [Awesome Spiking Neural Networks](https://github.com/zhouchenlin2096/Awesome-Spiking-Neural-Networks) (<span data-github-stars="zhouchenlin2096/Awesome-Spiking-Neural-Networks">823</span> stars)<br>
-[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/zhouchenlin2096/Awesome-Spiking-Neural-Networks)
+🧠 [Awesome Spiking Neural Networks](https://github.com/TheBrainLab/Awesome-Spiking-Neural-Networks) (<span data-github-stars="TheBrainLab/Awesome-Spiking-Neural-Networks">{{ site.data.profile_metrics.project_stars["TheBrainLab/Awesome-Spiking-Neural-Networks"] }}</span> stars)<br>
+[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/TheBrainLab/Awesome-Spiking-Neural-Networks)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](http://makeapullrequest.com)
 
 I initiated and maintain this curated SNN paper/code/resource list as the project's second contributor. PRs for missing SNN papers are welcome.

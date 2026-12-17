@@ -2,7 +2,7 @@
 """Refresh public profile metrics for the homepage.
 
 The site is static, so this script writes the latest successful values into
-_data/profile_metrics.yml. If Scholar or CSDN blocks an automated request, the
+_data/profile_metrics.json. If a service blocks an automated request, the
 previous value is kept instead of failing the build.
 """
 
@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+import os
 import pathlib
 import re
 import sys
@@ -20,7 +21,7 @@ import urllib.request
 
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
-DATA_FILE = ROOT / "_data" / "profile_metrics.yml"
+DATA_FILE = ROOT / "_data" / "profile_metrics.json"
 GITHUB_USER = "JackieWang9811"
 GITHUB_EXTRA_REPOS = [
     "TheBrainLab/Awesome-Spiking-Neural-Networks",
@@ -30,28 +31,12 @@ SCHOLAR_ID = "jz4IkO0AAAAJ"
 CSDN_USER = "jq_98"
 
 
-def read_existing() -> dict[str, str]:
-    if not DATA_FILE.exists():
-        return {}
-
-    metrics: dict[str, str] = {}
-    for line in DATA_FILE.read_text(encoding="utf-8").splitlines():
-        if ":" not in line or line.lstrip().startswith("#"):
-            continue
-        key, value = line.split(":", 1)
-        metrics[key.strip()] = value.strip().strip('"').strip("'")
-    return metrics
+def read_existing() -> dict:
+    return json.loads(DATA_FILE.read_text(encoding="utf-8"))
 
 
-def write_metrics(metrics: dict[str, str]) -> None:
-    keys = [
-        "google_scholar_citations",
-        "github_stars",
-        "csdn_views",
-        "updated_at",
-    ]
-    lines = [f'{key}: "{metrics.get(key, "")}"' for key in keys]
-    DATA_FILE.write_text("\n".join(lines) + "\n", encoding="utf-8")
+def write_metrics(metrics: dict) -> None:
+    DATA_FILE.write_text(json.dumps(metrics, indent=2) + "\n", encoding="utf-8")
 
 
 def format_int(value: int | str) -> str:
@@ -76,7 +61,7 @@ def fetch_text(url: str, headers: dict[str, str] | None = None) -> str:
         return response.read().decode(charset, errors="replace")
 
 
-def keep_previous_on_error(name: str, previous: dict[str, str], fetcher) -> str:
+def keep_previous_on_error(name: str, previous: dict, fetcher) -> str:
     try:
         value = fetcher()
         if value:
@@ -87,54 +72,48 @@ def keep_previous_on_error(name: str, previous: dict[str, str], fetcher) -> str:
     return previous.get(name, "")
 
 
-def fetch_github_stars() -> str:
-    total = 0
-    counted_repos: set[str] = set()
+def github_json(path: str):
+    headers = {"Accept": "application/vnd.github+json"}
+    if token := os.environ.get("GH_TOKEN"):
+        headers["Authorization"] = f"Bearer {token}"
+    return json.loads(fetch_text(f"https://api.github.com/{path}", headers))
+
+
+def update_github_stars(metrics: dict) -> None:
+    # Reuse the same counts for the profile total and the individual projects.
+    counts = {}
+    complete = True
     page = 1
-    while True:
-        query = urllib.parse.urlencode(
-            {"per_page": 100, "type": "owner", "sort": "full_name", "page": page}
-        )
-        url = f"https://api.github.com/users/{GITHUB_USER}/repos?{query}"
-        request = urllib.request.Request(
-            url,
-            headers={
-                "Accept": "application/vnd.github+json",
-                "User-Agent": "JackieWang9811.github.io metrics updater",
-                "X-GitHub-Api-Version": "2022-11-28",
-            },
-        )
-        with urllib.request.urlopen(request, timeout=25) as response:
-            repos = json.loads(response.read().decode("utf-8"))
-        if not repos:
-            break
-        for repo in repos:
-            full_name = repo.get("full_name")
-            if full_name and full_name not in counted_repos:
-                counted_repos.add(full_name)
-                total += int(repo.get("stargazers_count", 0))
-        if len(repos) < 100:
-            break
-        page += 1
+    try:
+        while True:
+            query = urllib.parse.urlencode(
+                {"per_page": 100, "type": "owner", "sort": "full_name", "page": page}
+            )
+            repos = github_json(f"users/{GITHUB_USER}/repos?{query}")
+            for repo in repos:
+                counts[repo["full_name"]] = int(repo["stargazers_count"])
+            if len(repos) < 100:
+                break
+            page += 1
+    except Exception as exc:
+        complete = False
+        print(f"Keeping previous GitHub total: {exc}", file=sys.stderr)
 
-    for full_name in GITHUB_EXTRA_REPOS:
-        if full_name in counted_repos:
+    for name in GITHUB_EXTRA_REPOS:
+        if name in counts:
             continue
-        url = f"https://api.github.com/repos/{full_name}"
-        request = urllib.request.Request(
-            url,
-            headers={
-                "Accept": "application/vnd.github+json",
-                "User-Agent": "JackieWang9811.github.io metrics updater",
-                "X-GitHub-Api-Version": "2022-11-28",
-            },
-        )
-        with urllib.request.urlopen(request, timeout=25) as response:
-            repo = json.loads(response.read().decode("utf-8"))
-        counted_repos.add(full_name)
-        total += int(repo.get("stargazers_count", 0))
+        try:
+            counts[name] = int(github_json(f"repos/{name}")["stargazers_count"])
+        except Exception as exc:
+            complete = False
+            print(f"Keeping previous stars for {name}: {exc}", file=sys.stderr)
 
-    return format_int(total)
+    # Never replace the aggregate with a partial sum after a failed request.
+    if complete and metrics["project_stars"].keys() <= counts.keys():
+        metrics["github_stars"] = format_int(sum(counts.values()))
+    for name in metrics["project_stars"]:
+        if name in counts:
+            metrics["project_stars"][name] = counts[name]
 
 
 def fetch_google_scholar_citations() -> str:
@@ -182,9 +161,7 @@ def fetch_csdn_views() -> str:
 def main() -> None:
     previous = read_existing()
     metrics = dict(previous)
-    metrics["github_stars"] = keep_previous_on_error(
-        "github_stars", previous, fetch_github_stars
-    )
+    update_github_stars(metrics)
     metrics["google_scholar_citations"] = keep_previous_on_error(
         "google_scholar_citations", previous, fetch_google_scholar_citations
     )

@@ -1,72 +1,64 @@
 (function () {
-  var metricsUrl =
-    "https://api.github.com/repos/JackieWang9811/JackieWang9811.github.io/contents/_data/profile_metrics.yml?ref=master";
+  // A scheduled metrics commit can be newer than the last Pages build.
+  var snapshotUrl =
+    "https://raw.githubusercontent.com/JackieWang9811/JackieWang9811.github.io/master/_data/profile_metrics.json";
+  var projects = new Map();
+  var live = new Set();
 
-  function parseMetrics(text) {
-    return text.split(/\r?\n/).reduce(function (metrics, line) {
-      var match = line.match(/^([a-z_]+):\s*["']?([^"']*)["']?\s*$/);
-      if (match && match[2]) {
-        metrics[match[1]] = match[2];
-      }
-      return metrics;
-    }, {});
-  }
-
-  function updateMetric(key, value) {
-    if (!value) {
-      return;
-    }
-    var nodes = document.querySelectorAll('[data-profile-metric="' + key + '"]');
-    Array.prototype.forEach.call(nodes, function (node) {
-      node.textContent = value;
-    });
-  }
-
-  function updateProjectStars() {
-    var starNodes = document.querySelectorAll("[data-github-stars]");
-    Array.prototype.forEach.call(starNodes, function (node) {
-      var repo = node.getAttribute("data-github-stars");
-      if (!repo) {
-        return;
-      }
-
-      fetch("https://api.github.com/repos/" + repo, { cache: "no-store" })
-        .then(function (response) {
-          if (!response.ok) {
-            throw new Error("Unable to fetch repository stars");
-          }
-          return response.json();
-        })
-        .then(function (repoInfo) {
-          if (typeof repoInfo.stargazers_count === "number") {
-            node.textContent = repoInfo.stargazers_count.toLocaleString();
-          }
-        })
-        .catch(function () {
-          // Keep the statically rendered fallback value.
-        });
-    });
-  }
-
-  fetch(metricsUrl, { cache: "no-store" })
-    .then(function (response) {
+  function fetchJson(url) {
+    return fetch(url, { cache: "no-store" }).then(function (response) {
       if (!response.ok) {
-        throw new Error("Unable to fetch profile metrics");
+        throw new Error("Unable to fetch metrics");
       }
       return response.json();
-    })
-    .then(function (payload) {
-      return atob(payload.content.replace(/\s/g, ""));
-    })
-    .then(parseMetrics)
+    });
+  }
+
+  function showStars(repo, count, isLive) {
+    if (!Number.isInteger(count) || count < 0 || (!isLive && live.has(repo))) {
+      return;
+    }
+    if (isLive) {
+      live.add(repo);
+    }
+    projects.get(repo).forEach(function (node) {
+      node.textContent = count.toLocaleString("en-US");
+    });
+  }
+
+  document.querySelectorAll("[data-github-stars]").forEach(function (node) {
+    var repo = node.getAttribute("data-github-stars");
+    if (!projects.has(repo)) {
+      projects.set(repo, []);
+    }
+    projects.get(repo).push(node);
+  });
+
+  fetchJson(snapshotUrl)
     .then(function (metrics) {
-      updateMetric("google_scholar_citations", metrics.google_scholar_citations);
-      updateMetric("github_stars", metrics.github_stars);
-      updateMetric("csdn_views", metrics.csdn_views);
+      document.querySelectorAll("[data-profile-metric]").forEach(function (node) {
+        var value = metrics[node.getAttribute("data-profile-metric")];
+        if (value) {
+          node.textContent = value;
+        }
+      });
+      projects.forEach(function (_, repo) {
+        if (metrics.project_stars) {
+          showStars(repo, metrics.project_stars[repo], false);
+        }
+      });
     })
     .catch(function () {
-      // Keep the statically rendered fallback values.
+      // Keep the values rendered by Jekyll if the snapshot is unavailable.
     });
 
-  updateProjectStars();
+  projects.forEach(function (_, repo) {
+    fetchJson("https://api.github.com/repos/" + repo)
+      .then(function (info) {
+        showStars(repo, info.stargazers_count, true);
+      })
+      .catch(function () {
+        // Rate-limited visitors still see the latest available snapshot.
+      });
+  });
 })();
