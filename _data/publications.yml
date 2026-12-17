@@ -55,7 +55,6 @@
       title: "Softmax-Free Spiking Transformers for Language Modeling via Winner-Take-All Attention"
       authors: Chenlin Zhou, Sihang Guo, Jiaqi Wang, Dongyang Ma, Kaiwei Che, Baiyu Chen, Qingyan Meng, Zhengyu Ma, Yonghong Tian
       url: https://openreview.net/forum?id=dkrS44C3mg
-      arxiv: https://arxiv.org/abs/2604.11321
 
     - venue: AAAI 2027
       title: "No One-Size-Fits-All: Context-Aware Neuronal Differentiation for Fully Spike-Driven LLM Conversion"
@@ -94,8 +93,8 @@
       url: https://papers.miccai.org/miccai-2025/0927-Paper3661.html
 
 - id: submitted
-  en: Submitted
-  zh: 投稿中
+  en: Selected Submissions
+  zh: 部分在投论文
   papers:
     - venue: arXiv
       title: "BiSpikCLM: Spiking Large Language Models with Causal Spiking Self-Attention and Spike-Form Knowledge Distillation"
