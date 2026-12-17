@@ -1,0 +1,129 @@
+- id: first
+  en: First-Author Papers
+  zh: 第一作者论文
+  papers:
+    - venue: AAAI 2026
+      detail: Main Track
+      detail_zh: 主会
+      title: "SpikCommander: A High-performance Spiking Transformer with Multi-view Learning for Efficient Speech Command Recognition"
+      authors: Jiaqi Wang, Liutao Yu, Xiongri Shen, Sihang Guo, Chenlin Zhou, Leilei Zhao, Yi Zhong, Zhiguo Zhang*, Zhengyu Ma*
+      url: https://arxiv.org/abs/2511.07883v1
+      code: https://github.com/JackieWang9811/SCommander
+
+    - venue: NeurIPS 2025
+      detail: Main Track
+      detail_zh: 主会
+      title: "S²M-Former: Spiking Symmetric Mixing Branchformer for Brain Auditory Attention Detection"
+      authors: Jiaqi Wang, Zhengyu Ma*, Xiongri Shen, Chenlin Zhou, Leilei Zhao, Han Zhang, Yi Zhong, Siqi Cai, Zhenxi Song, Zhiguo Zhang*
+      url: https://arxiv.org/abs/2508.05164
+      code: https://github.com/JackieWang9811/S2M-Former
+
+    - venue: Neural Networks
+      detail: Oct 2025
+      detail_zh: 2025 年 10 月
+      title: "Efficient Speech Command Recognition Leveraging Spiking Neural Network and Curriculum Learning-based Knowledge Distillation"
+      authors: Jiaqi Wang, Liutao Yu, Liwei Huang, Chenlin Zhou, Han Zhang, Zhenxi Song, Min Zhang, Zhengyu Ma*, Zhiguo Zhang*
+      url: https://arxiv.org/abs/2412.12858
+      code: https://github.com/JackieWang9811/SpikeSCR
+
+    - venue: ACL 2024
+      detail: Main Conference
+      detail_zh: 主会
+      title: "Enhancing EEG-to-Text Decoding through Transferable Representations from Pre-trained Contrastive EEG-Text Masked Autoencoder"
+      authors: Jiaqi Wang, Zhenxi Song*, Zhengyu Ma, Xipeng Qiu, Min Zhang, Zhiguo Zhang*
+      url: https://arxiv.org/abs/2402.17433
+      code: https://github.com/JackieWang9811/CET-MAE
+
+    - venue: BSPC
+      venue_full: Biomedical Signal Processing and Control
+      detail: Jan 2023
+      detail_zh: 2023 年 1 月
+      title: "A multi-classification algorithm based on multi-domain information fusion for motor imagery BCI"
+      authors: Jiaqi Wang, Wanzhong Chen, Mingyang Li*
+      url: https://www.sciencedirect.com/science/article/pii/S1746809422007066
+
+- id: accepted
+  en: Published or Accepted
+  zh: 已发表或已录用
+  papers:
+    - venue: ICLR 2027
+      title: "When Weak Attention Goes Silent: Repairing Context-Amplified Attention Distortion in Spiking Language Models"
+      authors: Sihang Guo, Chenlin Zhou, Jiaqi Wang, Qingyan Meng, Zhengyu Ma
+      url: https://openreview.net/forum?id=0zJ8SGJr0a
+
+    - venue: ICLR 2027
+      title: "Softmax-Free Spiking Transformers for Language Modeling via Winner-Take-All Attention"
+      authors: Chenlin Zhou, Sihang Guo, Jiaqi Wang, Dongyang Ma, Kaiwei Che, Baiyu Chen, Qingyan Meng, Zhengyu Ma, Yonghong Tian
+      url: https://openreview.net/forum?id=dkrS44C3mg
+      arxiv: https://arxiv.org/abs/2604.11321
+
+    - venue: AAAI 2027
+      title: "No One-Size-Fits-All: Context-Aware Neuronal Differentiation for Fully Spike-Driven LLM Conversion"
+      authors: Sihang Guo, Chenlin Zhou, Jiaqi Wang, Qingyan Meng, Zhengyu Ma
+      url: https://openreview.net/forum?id=HYMD20mU78
+
+    - venue: AAAI 2026
+      detail: Oral
+      detail_zh: 口头报告
+      title: "Spikingformer: A Key Foundation Model for Spiking Neural Networks"
+      authors: Chenlin Zhou, Liutao Yu, Zhaokun Zhou, Han Zhang, Jiaqi Wang, Zhengyu Ma, Huihui Zhou, Yonghong Tian
+      url: https://openreview.net/forum?id=SmZTeHYlCa
+
+    - venue: npj Digital Medicine
+      detail: "2026"
+      title: "BrainCSD: a hierarchical consistency-driven MoE framework for connectome synthesis and multitask brain trait prediction"
+      authors: Xiongri Shen, Jiaqi Wang, Zhenxi Song, Yi Zhong, Leilei Zhao, Liling Li, Yichen Wei, Lingyan Liang, Demao Deng, Kaiming Dong, Shuqiang Wang, Baiying Lei, Zhiguo Zhang
+      url: https://doi.org/10.1038/s41746-026-03237-6
+
+    - venue: Information Fusion
+      detail: "2026"
+      title: "Pattern-Aware Diffusion Synthesis of fMRI/dMRI with Tissue and Microstructural Refinement"
+      authors: Xiongri Shen, Jiaqi Wang, Yi Zhong, Zhenxi Song, Leilei Zhao, Yichen Wei, Lingyan Liang, Shuqiang Wang, Baiying Lei, Demao Deng, Zhiguo Zhang
+      url: https://arxiv.org/abs/2511.04963
+
+    - venue: ACL 2025
+      detail: Findings
+      title: "BrainECHO: Semantic Brain Signal Decoding through Vector-Quantized Spectrogram Reconstruction for Whisper-Enhanced Text Generation"
+      authors: Jilong Li, Zhenxi Song, Jiaqi Wang, Meishan Zhang, Honghai Liu, Min Zhang, Zhiguo Zhang
+      url: https://aclanthology.org/2025.findings-acl.142/
+      arxiv: https://arxiv.org/abs/2410.14971
+
+    - venue: MICCAI 2025
+      title: "Thread the Needle: Genomics-Guided Prompt-Bridged Attention Model for Survival Prediction of Glioma Based on MRI Images"
+      authors: Yi Zhong, Xubin Zheng, Xiongri Shen, Jiaqi Wang, Leilei Zhao, Zhenxi Song, Zhiguo Zhang
+      url: https://papers.miccai.org/miccai-2025/0927-Paper3661.html
+
+- id: submitted
+  en: Submitted
+  zh: 投稿中
+  papers:
+    - venue: arXiv
+      title: "BiSpikCLM: Spiking Large Language Models with Causal Spiking Self-Attention and Spike-Form Knowledge Distillation"
+      authors: Sihang Guo, Chenlin Zhou, Jiaqi Wang, Kehai Chen, Qingyan Meng, Zhengyu Ma
+      url: https://arxiv.org/abs/2605.13859
+
+    - venue: arXiv
+      title: "Adaptive Spiking Neurons for Vision and Language Modeling"
+      authors: Chenlin Zhou, Sihang Guo, Jiaqi Wang, Dongyang Ma, Jin Cheng, Qingyan Meng, Zhengyu Ma, Yonghong Tian
+      url: https://arxiv.org/abs/2604.12365
+
+    - venue: arXiv
+      title: "Brain-Atlas-Guided Generative Counterfactual Attention for Explainable Cognitive Decline Diagnosis Using Multimodal Connectomes"
+      authors: Xiongri Shen, Jiaqi Wang, Zhenxi Song, Yi Zhong, Leilei Zhao, Xin He, Baiying Lei, Zhiguo Zhang
+      url: https://arxiv.org/abs/2606.01237
+
+    - venue: arXiv
+      title: "Temporal-adaptive Weight Quantization for Spiking Neural Networks"
+      authors: Han Zhang, Qingyan Meng, Jiaqi Wang, Baiyu Chen, Zhengyu Ma, Xiaopeng Fan
+      url: https://arxiv.org/abs/2511.17567
+
+- id: patent
+  en: Patent
+  zh: 发明专利
+  papers:
+    - venue: CN Patent
+      detail: Granted Aug 2022
+      detail_zh: 2022 年 8 月授权
+      title: "A human-like robot motion system and control method based on human body posture control"
+      authors: Jiaqi Wang, Wanzhong Chen, Xiao Zheng
+      url: https://kns.cnki.net/kcms2/article/abstract?v=kxaUMs6x7-4I2jr5WTdXti3zQ9F92xu0nlgSAA876Br4k7Yiof5ge6un4lKDiSbV1SxF4BaaQuhTiBmtvRHVjHSjjN-2-bNX&uniplatform=NZKPT

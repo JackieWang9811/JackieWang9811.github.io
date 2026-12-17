@@ -1,0 +1,56 @@
+{% assign pub_lang = "en" %}
+{% if page.lang == "zh-CN" %}{% assign pub_lang = "zh" %}{% endif %}
+<div class="publications">
+  {% for group in site.data.publications %}
+    <section class="pub-group pub-group--{{ group.id }}" aria-labelledby="pub-{{ group.id }}">
+      <h3 id="pub-{{ group.id }}">
+        {% assign label_class = "pub-label" %}
+        {% if group.id == "accepted" or group.id == "submitted" %}
+          {% assign label_class = "pub-status" %}
+          {% if pub_lang == "zh" %}合作论文{% else %}Co-authored Papers{% endif %}
+        {% endif %}
+        <span class="{{ label_class }}">{{ group[pub_lang] }} <span class="pub-count">({{ group.papers.size }})</span></span>
+      </h3>
+      <ul role="list">
+        {% for paper in group.papers %}
+          <li class="pub">
+            <div class="pub-meta">
+              <span class="pub-venue"{% if paper.venue_full %} title="{{ paper.venue_full | escape }}"{% endif %}>{{ paper.venue | escape }}</span>
+              {% if paper.detail %}
+                <span>{% if pub_lang == "zh" %}{{ paper.detail_zh | default: paper.detail }}{% else %}{{ paper.detail }}{% endif %}</span>
+              {% endif %}
+              {% if paper.code %}
+                <a href="{{ paper.code | escape }}"><i class="fab fa-github" aria-hidden="true"></i> {% if pub_lang == "zh" %}代码{% else %}Code{% endif %}</a>
+              {% endif %}
+              {% if paper.arxiv %}
+                <a href="{{ paper.arxiv | escape }}">arXiv</a>
+              {% endif %}
+            </div>
+            <div class="pub-info">
+              <a class="pub-title" href="{{ paper.url | escape }}">{{ paper.title | escape }}</a>
+              {% assign authors = paper.authors | split: ", " %}
+              <div class="pub-authors">
+                {% for author in authors -%}
+                  {% if author == "Jiaqi Wang" -%}
+                    <strong>{{ author }}
+                      {%- unless forloop.first %} ({{ forloop.index }}{% case forloop.index %}{% when 2 %}nd{% when 3 %}rd{% else %}th{% endcase %}){% endunless -%}
+                    </strong>
+                  {%- else -%}
+                    {{ author | escape }}
+                  {%- endif -%}
+                  {% unless forloop.last %}, {% endunless %}
+                {%- endfor %}
+              </div>
+              {% if group.id == "accepted" %}
+                {% assign first_name = authors.first | split: " " | first | escape %}
+                <div class="pub-note">
+                  {% if pub_lang == "zh" %}恭喜 {{ first_name }}！{% else %}Congratulations to {{ first_name }}!{% endif %}
+                </div>
+              {% endif %}
+            </div>
+          </li>
+        {% endfor %}
+      </ul>
+    </section>
+  {% endfor %}
+</div>

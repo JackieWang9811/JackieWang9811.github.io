@@ -1,0 +1,147 @@
+.pub-group {
+  --pub-accent: #1649a0;
+  --pub-tint: #edf3ff;
+  margin-top: 24px;
+  overflow-wrap: anywhere;
+}
+
+.pub-group--accepted {
+  --pub-accent: #126955;
+  --pub-tint: #e8f6f1;
+}
+
+.pub-group--submitted {
+  --pub-accent: #895015;
+  --pub-tint: #fff3e1;
+}
+
+.pub-group h3 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 8px;
+  margin: 0;
+  color: #232e40;
+  font-family: inherit;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.pub-status {
+  padding-left: 10px;
+  border-left: 1px solid #c9d0d9;
+  color: var(--pub-accent);
+  font-size: 15px;
+}
+
+.pub-count {
+  margin-left: 3px;
+  font-size: 14px;
+  font-weight: 400;
+  color: #626d7d;
+}
+
+.pub-group ul {
+  padding: 0;
+  list-style: none;
+}
+
+.pub {
+  display: grid;
+  grid-template-columns: 164px minmax(0, 1fr);
+  gap: 20px;
+  padding: 16px 0;
+  margin: 0;
+  border-top: 1px solid #e5e9ee;
+  break-inside: avoid;
+}
+
+.pub-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+  color: #586575;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.pub-venue {
+  background: var(--pub-tint);
+  color: var(--pub-accent);
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.pub a {
+  color: #1649a0;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.pub a.pub-title {
+  display: block;
+  text-wrap: balance;
+  color: #1e304b;
+  font-size: 17px;
+  line-height: 1.4;
+}
+
+.pub a:hover, .pub a:focus-visible {
+  color: #1649a0;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.pub-authors {
+  text-wrap: pretty;
+  margin-top: 5px;
+  color: #576272;
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+.pub-authors strong {
+  color: #1e304b;
+  white-space: nowrap;
+}
+
+.pub-note {
+  margin-top: 5px;
+  color: var(--pub-accent);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+@media (max-width: 760px) {
+  .pub {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+  }
+
+  .pub-meta {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 12px;
+  }
+
+  .pub-group h3 {
+    font-size: 16px;
+  }
+
+  .pub-status {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 390px) {
+  .pub-status {
+    width: 100%;
+    padding-left: 0;
+    border: 0;
+  }
+}

@@ -123,72 +123,7 @@ If you are working on SNNs, edge AI, recommendation sequence modeling, BCI decod
 ## 📝 Publications 
 {: #publications .section-title }
 
-- <span style="display:inline-block; background-color:#00369F; color:#fff; padding:0px 7px; margin-right:5px; font-size:13px;">AAAI 2026</span> [
-SpikCommander: A High-performance Spiking Transformer with Multi-view Learning for Efficient Speech Command Recognition](https://arxiv.org/abs/2511.07883v1),
-   <ins>**Jiaqi Wang**</ins>, Liutao Yu, Xiongri Shen, Sihang Guo, Chenlin Zhou, Leilei Zhao, Yi Zhong, Zhiguo Zhang\*, Zhengyu Ma\*  <br>
-  **_Accepted by AAAI 2026 (Main Track)!_**  
-  **Code:** [Link](https://github.com/JackieWang9811/SCommander)
-
-- <span style="display:inline-block; background-color:#00369F; color:#fff; padding:0px 7px; margin-right:5px; font-size:13px;">NeurIPS 2025</span> [
-S&sup2;M-Former: Spiking Symmetric Mixing Branchformer for Brain Auditory Attention Detection](https://arxiv.org/abs/2508.05164),
-   <ins>**Jiaqi Wang**</ins>, Zhengyu Ma\*, Xiongri Shen, Chenlin Zhou, Leilei Zhao, Han Zhang, Yi Zhong, Siqi Cai, Zhenxi Song, Zhiguo Zhang\* <br>
-  **_ArXiv 2025.08  ➡️ Accepted by NeurIPS 2025 (Main Track)!_**  
-  **Code:** [Link](https://github.com/JackieWang9811/S2M-Former) 
-
-- <span style="display:inline-block; background-color:#00369F; color:#fff; padding:0px 7px; margin-right:5px; font-size:13px;">Neural Networks</span> [Efficient Speech Command Recognition Leveraging Spiking Neural Network and Curriculum Learning-based Knowledge Distillation](https://arxiv.org/abs/2412.12858),
-   <ins>**Jiaqi Wang**</ins>,  Liutao Yu, Liwei Huang, Chenlin Zhou, Han Zhang, Zhenxi Song, Min Zhang, Zhengyu Ma\*, Zhiguo Zhang\* <br>
-  **_ArXiv 2024.12  ➡️ Accepted by Neural Networks (2025.10)!_**  
-  **Code:** [Link](https://github.com/JackieWang9811/SpikeSCR) 
-
-- <span style="display:inline-block; background-color:#00369F; color:#fff; padding:0px 7px; margin-right:5px; font-size:13px;">ACL 2024</span> [Enhancing EEG-to-Text Decoding through Transferable Representations from Pre-trained Contrastive EEG-Text Masked Autoencoder](https://arxiv.org/abs/2402.17433),
-   <ins>**Jiaqi Wang**</ins>,  Zhenxi Song\*,  Zhengyu Ma, Xipeng Qiu, Min Zhang, Zhiguo Zhang\* <br>
-  **_ArXiv 2024.02 ➡️ Accepted by ACL 2024 (Main Conference)!_**  
-  **Code:** [Link](https://github.com/JackieWang9811/CET-MAE) 
-    
-- <span style="display:inline-block; background-color:#00369F; color:#fff; padding:0px 7px; margin-right:5px; font-size:13px;">Biomedical Signal Processing and Control</span> [A multi-classification algorithm based on multi-domain information fusion for motor imagery BCI](https://www.sciencedirect.com/science/article/pii/S1746809422007066),
-  <ins>**Jiaqi Wang**</ins>, Wanzhong Chen, Mingyang Li\* <br>
-  **_Biomedical Signal Processing and Control (BSPC) 2023.01_**
-
-- <span style="display:inline-block; background-color:#00369F; color:#fff; padding:0px 7px; margin-right:5px; font-size:13px;">CN Invention Patent</span> [A human-like robot motion system and control method based on human body posture control](https://kns.cnki.net/kcms2/article/abstract?v=kxaUMs6x7-4I2jr5WTdXti3zQ9F92xu0nlgSAA876Br4k7Yiof5ge6un4lKDiSbV1SxF4BaaQuhTiBmtvRHVjHSjjN-2-bNX&uniplatform=NZKPT), <ins>**Jiaqi Wang**</ins>, Wanzhong Chen, Xiao Zheng<br>
-  **_Granted Chinese Invention Patent 2022.08_**
-
-📖 **Co-authored Publications**
-
-- <span style="display:inline-block; background-color:#00369F; color:#fff; padding:0px 7px; margin-right:5px; font-size:13px;">ICLR 2027</span> [When Weak Attention Goes Silent: Repairing Context-Amplified Attention Distortion in Spiking Language Models](https://openreview.net/forum?id=0zJ8SGJr0a),
- Sihang Guo, Chenlin Zhou, <ins>**Jiaqi Wang (3rd)**</ins>, Qingyan Meng, Zhengyu Ma
-
-- <span style="display:inline-block; background-color:#00369F; color:#fff; padding:0px 7px; margin-right:5px; font-size:13px;">ICLR 2027</span> [Softmax-Free Spiking Transformers for Language Modeling via Winner-Take-All Attention](https://openreview.net/forum?id=dkrS44C3mg),
- Chenlin Zhou, Sihang Guo, <ins>**Jiaqi Wang (3rd)**</ins>, Dongyang Ma, Kaiwei Che, Baiyu Chen, Qingyan Meng, Zhengyu Ma, Yonghong Tian. [arXiv](https://arxiv.org/abs/2604.11321)
-
-- <span style="display:inline-block; background-color:#00369F; color:#fff; padding:0px 7px; margin-right:5px; font-size:13px;">AAAI 2027</span> [No One-Size-Fits-All: Context-Aware Neuronal Differentiation for Fully Spike-Driven LLM Conversion](https://openreview.net/forum?id=HYMD20mU78),
- Sihang Guo, Chenlin Zhou, <ins>**Jiaqi Wang (3rd)**</ins>, Qingyan Meng, Zhengyu Ma
-
-- <span style="display:inline-block; background-color:#00369F; color:#fff; padding:0px 7px; margin-right:5px; font-size:13px;">AAAI 2026 Oral</span> [Spikingformer: A Key Foundation Model for Spiking Neural Networks](https://openreview.net/forum?id=SmZTeHYlCa&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DAAAI.org%2F2026%2FConference%2FAuthors%23your-submissions)),
- Chenlin Zhou, Liutao Yu, Zhaokun Zhou, Han Zhang, <ins>**Jiaqi Wang (5th)**</ins>, Zhengyu Ma, Huihui Zhou, Yonghong Tian
-
-- <span style="display:inline-block; background-color:#00369F; color:#fff; padding:0px 7px; margin-right:5px; font-size:13px;">npj Digital Medicine 2026</span> [BrainCSD: a hierarchical consistency-driven MoE framework for connectome synthesis and multitask brain trait prediction](https://doi.org/10.1038/s41746-026-03237-6),
- Xiongri Shen, <ins>**Jiaqi Wang (2nd)**</ins>, Zhenxi Song, Yi Zhong, Leilei Zhao, Liling Li, Yichen Wei, Lingyan Liang, Demao Deng, Kaiming Dong, Shuqiang Wang, Baiying Lei, Zhiguo Zhang
-
-- <span style="display:inline-block; background-color:#00369F; color:#fff; padding:0px 7px; margin-right:5px; font-size:13px;">Information Fusion 2026</span> [Pattern-Aware Diffusion Synthesis of fMRI/dMRI with Tissue and Microstructural Refinement](https://arxiv.org/abs/2511.04963),
- Xiongri Shen, <ins>**Jiaqi Wang (2nd)**</ins>, Yi Zhong, Zhenxi Song, Leilei Zhao, Yichen Wei, Lingyan Liang, Shuqiang Wang, Baiying Lei, Demao Deng, Zhiguo Zhang
-
-- <span style="display:inline-block; background-color:#00369F; color:#fff; padding:0px 7px; margin-right:5px; font-size:13px;">ACL 2025 Findings</span> [BrainECHO: Semantic Brain Signal Decoding through Vector-Quantized Spectrogram Reconstruction for Whisper-Enhanced Text Generation](https://arxiv.org/abs/2410.14971),
- Jilong Li, Zhenxi Song, <ins>**Jiaqi Wang (3rd)**</ins>, Meishan Zhang, Honghai Liu, Min Zhang, Zhiguo Zhang
-
-- <span style="display:inline-block; background-color:#00369F; color:#fff; padding:0px 7px; margin-right:5px; font-size:13px;">MICCAI 2025</span> [Thread the Needle: Genomics-Guided Prompt-Bridged Attention Model for Survival Prediction of Glioma Based on MRI Images](https://arxiv.org/abs/2410.14971),
-Yi Zhong, Xubin Zheng, Xiongri Shen, <ins>**Jiaqi Wang (4th)**</ins>, Leilei Zhao, Zhenxi Song, Zhiguo Zhang
-
-- <span style="display:inline-block; background-color:#00369F; color:#fff; padding:0px 7px; margin-right:5px; font-size:13px;">ArXiv</span> [BiSpikCLM: Spiking Large Language Models with Causal Spiking Self-Attention and Spike-Form Knowledge Distillation](https://arxiv.org/abs/2605.13859),
- Sihang Guo, Chenlin Zhou, <ins>**Jiaqi Wang (3rd)**</ins>, Kehai Chen, Qingyan Meng, Zhengyu Ma
-
-- <span style="display:inline-block; background-color:#00369F; color:#fff; padding:0px 7px; margin-right:5px; font-size:13px;">ArXiv</span> [Adaptive Spiking Neurons for Vision and Language Modeling](https://arxiv.org/abs/2604.12365),
- Chenlin Zhou, Sihang Guo, <ins>**Jiaqi Wang (3rd)**</ins>, Dongyang Ma, Jin Cheng, Qingyan Meng, Zhengyu Ma, Yonghong Tian
-
-- <span style="display:inline-block; background-color:#00369F; color:#fff; padding:0px 7px; margin-right:5px; font-size:13px;">ArXiv</span> [Brain-Atlas-Guided Generative Counterfactual Attention for Explainable Cognitive Decline Diagnosis Using Multimodal Connectomes](https://arxiv.org/abs/2606.01237),
- Xiongri Shen, <ins>**Jiaqi Wang (2nd)**</ins>, Zhenxi Song, Yi Zhong, Leilei Zhao, Xin He, Baiying Lei, Zhiguo Zhang
-
-- <span style="display:inline-block; background-color:#00369F; color:#fff; padding:0px 7px; margin-right:5px; font-size:13px;">ArXiv</span> [Temporal-adaptive Weight Quantization for Spiking Neural Networks](https://arxiv.org/abs/2511.17567),
- Han Zhang, Qingyan Meng, <ins>**Jiaqi Wang (3rd)**</ins>, Baiyu Chen, Zhengyu Ma, Xiaopeng Fan
+{% include publications.html %}
 
 ## 🎓 Education
 {: #education .section-title }
