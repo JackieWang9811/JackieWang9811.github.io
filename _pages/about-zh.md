@@ -18,7 +18,7 @@ lang: zh-CN
 
 我的研究关注类脑智能，尤其是面向端侧、轻量级、低功耗场景的神经网络模型，例如脉冲神经网络，以及它们在时序建模中的应用，包括语言认知、听觉认知和神经/语音信号解码。近期，我在字节跳动的实习研究也延伸到大规模推荐系统中的序列建模。代表性项目包括 [CET-MAE](https://github.com/JackieWang9811/CET-MAE)、[S<sup>2</sup>M-Former](https://github.com/JackieWang9811/S2M-Former)、[SpikeSCR](https://github.com/JackieWang9811/SpikeSCR) 和 [SpikCommander](https://github.com/JackieWang9811/SCommander)。我也是 [Awesome Spiking Neural Networks](https://github.com/zhouchenlin2096/Awesome-Spiking-Neural-Networks)（<span data-github-stars="zhouchenlin2096/Awesome-Spiking-Neural-Networks">823</span> stars）的发起人和第二贡献者。
 
-截至目前，我已有 **13 篇论文** 发表或被录用，另有 **约 10 篇论文** 在投。
+我参与撰写的 13 篇论文已发表或被录用，其中 5 篇由我担任第一作者。另有约 10 篇论文在投。
 
 我硕士毕业于[吉林大学](https://www.jlu.edu.cn/)控制科学与工程专业，导师为[陈万忠教授](https://dce.jlu.edu.cn/info/1182/9723.htm)。本科毕业于[东北电力大学](http://www.neepu.edu.cn/)自动化专业，导师为沈学强副教授。
 
@@ -41,12 +41,14 @@ lang: zh-CN
 - **面向端侧 AI 的高效语音与语言模型**，探索轻量级、低功耗、高性能网络
 - **神经/语音信号解码**，包括 EEG、ECG、EMG 以及听觉注意/认知建模
 
----
-
-### 🤝 合作交流
-
-我希望构建高效、可部署的 AI 系统，将类脑模型、时序序列建模与神经/语音信号理解连接起来。<br>
-如果你正在研究 SNN、端侧 AI、推荐系统序列建模、BCI 解码或高效语音/语言模型架构，非常欢迎交流与合作！
+<section class="collaboration" aria-labelledby="-合作交流">
+  <div class="collaboration__header">
+    <h3 id="-合作交流">🤝 合作交流</h3>
+    <a href="mailto:{{ site.author.email }}"><i class="fas fa-envelope" aria-hidden="true"></i> 邮件联系</a>
+  </div>
+  <p>脉冲神经网络能否在保持准确率的同时，降低端侧语音和语言模型的推理延迟与能耗？</p>
+  <p>欢迎一起在同一设备上对比脉冲网络与传统网络，也欢迎在脑机接口解码和推荐系统序列建模方面开展合作。</p>
+</section>
 
 ## 🌟 代表项目
 {: #featured-projects .section-title }

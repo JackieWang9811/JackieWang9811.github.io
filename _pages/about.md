@@ -21,7 +21,7 @@ Hi! I'm **Jiaqi Wang**. You can call me Jackie, which sounds like Jiaqi. I'm a l
 
 My research focuses on brain-inspired intelligence, especially on-device, lightweight, and low-power neural models such as spiking neural networks, and their applications in temporal modeling, including language cognition, auditory cognition, and neural/speech signal decoding. More recently, my internship at ByteDance has extended my work to sequence modeling for large-scale recommendation systems. Representative projects include [CET-MAE](https://github.com/JackieWang9811/CET-MAE), [S<sup>2</sup>M-Former](https://github.com/JackieWang9811/S2M-Former), [SpikeSCR](https://github.com/JackieWang9811/SpikeSCR), and [SpikCommander](https://github.com/JackieWang9811/SCommander). I also initiated [Awesome Spiking Neural Networks](https://github.com/zhouchenlin2096/Awesome-Spiking-Neural-Networks) (<span data-github-stars="zhouchenlin2096/Awesome-Spiking-Neural-Networks">823</span> stars) and serve as its second contributor.
 
-So far, **13 of my papers** have been published or accepted for publication, and **about 10 more** are under review.
+I have co-authored 13 published or accepted papers, including 5 as first author. About 10 more manuscripts are under review.
 
 I received my M.Eng. degree in Control Science and Engineering from [Jilin University](https://www.jlu.edu.cn/) (JLU), where I worked with Prof. [Wanzhong Chen](https://dce.jlu.edu.cn/info/1182/9723.htm). I obtained my B.Eng. degree in Automation from [Northeast Electric Power University](http://www.neepu.edu.cn/) (NEEPU) under the supervision of Associate Prof. Xueqiang Shen.
 
@@ -44,12 +44,14 @@ My research mainly focuses on:
 - **Efficient Speech and Language Models for Edge AI**, targeting lightweight, low-power, and high-performance networks
 - **Neural/Speech Signal Decoding**, including EEG, ECG, EMG, and auditory attention/cognition
 
----
-
-### 🤝 Call for Collaboration
-
-I am passionate about building efficient, deployable AI systems that connect brain-inspired models, temporal sequence modeling, and neural/speech signal understanding.<br>
-If you are working on SNNs, edge AI, recommendation sequence modeling, BCI decoding, or efficient speech/language architectures, I would be very happy to collaborate!
+<section class="collaboration" aria-labelledby="-call-for-collaboration">
+  <div class="collaboration__header">
+    <h3 id="-call-for-collaboration">🤝 Call for Collaboration</h3>
+    <a href="mailto:{{ site.author.email }}"><i class="fas fa-envelope" aria-hidden="true"></i> Email me</a>
+  </div>
+  <p>Can SNNs cut latency and energy use in on-device speech and language models without sacrificing accuracy?</p>
+  <p>I'd like to compare spiking and conventional models on the same hardware. I also welcome collaborations on BCI decoding and sequence modeling for recommender systems.</p>
+</section>
 
 ## 🌟 Featured Projects
 {: #featured-projects .section-title }
