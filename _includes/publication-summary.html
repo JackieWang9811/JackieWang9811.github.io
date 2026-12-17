@@ -1,0 +1,8 @@
+{% assign first_author_group = site.data.publications | where: "id", "first" | first %}
+{% assign coauthor_group = site.data.publications | where: "id", "accepted" | first %}
+{% assign paper_total = first_author_group.papers.size | plus: coauthor_group.papers.size %}
+{% if page.lang == "zh-CN" %}
+我参与撰写的 {{ paper_total }} 篇论文已发表或被录用，其中 {{ first_author_group.papers.size }} 篇由我担任第一作者。另有约 10 篇论文在投。
+{% else %}
+I have co-authored {{ paper_total }} published or accepted papers, including {{ first_author_group.papers.size }} as first author. About 10 more manuscripts are under review.
+{% endif %}

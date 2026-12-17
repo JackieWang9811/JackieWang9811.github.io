@@ -1,3 +1,30 @@
+.phd-openings {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 10px;
+  margin: 0 0 20px;
+  padding: 12px 16px;
+  border-left: 3px solid #c08023;
+  background: #fff8e9;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #45423a;
+}
+
+.phd-openings i,
+.phd-openings strong {
+  color: #844d0b;
+}
+
+.phd-openings i {
+  margin-top: 5px;
+}
+
+.phd-openings a {
+  color: #1649a0;
+  text-underline-offset: 3px;
+}
+
 .research-band,
 .profile-list,
 .oss-project,
