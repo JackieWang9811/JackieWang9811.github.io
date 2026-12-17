@@ -12,6 +12,8 @@
 
 \definecolor{linkblue}{HTML}{0000AA}
 \hypersetup{
+  pdftitle={Jiaqi Wang | Curriculum Vitae},
+  pdfauthor={Jiaqi Wang},
   colorlinks=true,
   linkcolor=linkblue,
   urlcolor=linkblue
@@ -23,33 +25,48 @@
 \setlist[itemize]{leftmargin=*, itemsep=1pt, topsep=1pt, parsep=0pt}
 
 \titleformat{\section}
-  {\normalsize\scshape\bfseries}
+  {\large\bfseries}
   {}
   {0pt}
   {}
-  [\vspace{-3pt}\titlerule]
-\titlespacing*{\section}{0pt}{7pt}{3pt}
+  [\vspace{-2pt}\titlerule]
+\titlespacing*{\section}{0pt}{9pt}{4pt}
 
-\newcommand{\cvname}[1]{\begin{center}{\Huge\bfseries\MakeUppercase{#1}}\end{center}}
-\newcommand{\cvheader}[3]{\begin{center}\href{mailto:#1}{#1} \,|\, \href{#2}{#2}\\[3pt]#3\end{center}}
-\newcommand{\entry}[4]{
+\newcommand{\entry}[4]{%
   \textbullet\ \textbf{#1}\hfill #2\\
-  \textit{#3}\hfill #4
+  \textit{#3}\hfill #4%
 }
-\newcommand{\pub}[4]{
-  \begin{tabularx}{\textwidth}{@{}p{0.64in}X@{}}
+\newcommand{\pub}[4]{%
+  \begin{tabularx}{\textwidth}{@{}p{0.4in}>{\raggedright\arraybackslash}X@{}}
     \textbf{[#1]} & \textbf{#2} \\
                  & \textit{#3} \\
                  & #4
-  \end{tabularx}\vspace{2pt}
+  \end{tabularx}\par\vspace{3pt}%
 }
-\newcommand{\service}[2]{\textbf{#1:} #2}
+\newcommand{\coauthor}[5]{%
+  \begin{tabularx}{\textwidth}{@{}p{0.4in}>{\raggedright\arraybackslash}X@{}}
+    \textbf{[#1]} & \textbf{#2} \\
+                 & {\small\textit{#3}\enspace\mbox{\href{#5}{#4}}}
+  \end{tabularx}\par\vspace{2pt}%
+}
+\newcommand{\submission}[4]{%
+  \begin{tabularx}{\textwidth}{@{}p{0.4in}>{\raggedright\arraybackslash}X@{}}
+    \textbf{[#1]} & \textbf{#2} \\
+                 & {\small\textit{#3}\enspace\href{#4}{arXiv}}
+  \end{tabularx}\par\vspace{2pt}%
+}
+\newcommand{\project}[3]{\item \href{#1}{\textbf{#2}}. #3}
 
 \begin{document}
-\fontsize{9.7}{10.8}\selectfont
-
-\cvname{Jiaqi Wang}
-\cvheader{mhwjq1998@gmail.com}{https://jackiewang9811.github.io/}{Harbin Institute of Technology (Shenzhen) \& Pengcheng Laboratory}
+\fontsize{9.7}{11.2}\selectfont
+\begin{center}
+  {\Huge\bfseries JIAQI WANG}\\[5pt]
+  Harbin Institute of Technology (Shenzhen) \& Pengcheng Laboratory\\[3pt]
+  \href{mailto:mhwjq1998@gmail.com}{mhwjq1998@gmail.com} \enspace|\enspace
+  \href{https://jackiewang9811.github.io/}{jackiewang9811.github.io} \enspace|\enspace
+  \href{https://scholar.google.com/citations?user=jz4IkO0AAAAJ}{Google Scholar} \enspace|\enspace
+  \href{https://github.com/JackieWang9811}{GitHub}
+\end{center}
 
 \section*{Education}
 \entry{Harbin Institute of Technology (Shenzhen) \& Pengcheng Laboratory}{Aug 2023 -- Present}
@@ -66,55 +83,104 @@ Advised by Prof. Wanzhong Chen
 {B.Eng. in Automation}{Jilin, China}
 
 \section*{Research Interests}
-Spiking neural networks, brain-inspired intelligence, temporal and sequential modeling, brain-computer interface, neural/speech signal decoding, and speech/language models.
+Brain-inspired computing and spiking neural networks (SNNs); efficient on-device speech and language models; sequence modeling for recommender systems; neural and speech signal decoding, auditory attention, and brain-computer interfaces.
+
+\section*{Industry Experience}
+\textbullet\ \textbf{ByteDance} \,|\, \textit{Intern}\hfill May 2026 -- Nov 2026\\
+Worked on sequence modeling for large-scale recommender systems.
+\vspace{4pt}
+
+\textbullet\ \textbf{Huawei ICT (Optic Line)} \,|\, \textit{AI Engineer Intern}\hfill Jun 2022 -- Aug 2022\\
+Worked on 3D computer vision, point cloud processing, and fiber-to-the-room (FTTR) systems.
 
 \section*{Selected Projects}
-\textbullet\ \textbf{Awesome Spiking Neural Networks}, initiator and second contributor, \href{https://github.com/zhouchenlin2096/Awesome-Spiking-Neural-Networks}{600+ stars}. A curated SNN paper/code/resource list for the community.\\
-\textbullet\ \textbf{SpikCommander}, \href{https://github.com/JackieWang9811/SCommander}{code}. High-performance spiking Transformer for efficient speech command recognition.\\
-\textbullet\ \textbf{S\textsuperscript{2}M-Former}, \href{https://github.com/JackieWang9811/S2M-Former}{code}. Spiking symmetric mixing Branchformer for brain auditory attention detection.\\
-\textbullet\ \textbf{SpikeSCR}, \href{https://github.com/JackieWang9811/SpikeSCR}{code}. Efficient speech command recognition with SNNs and curriculum distillation.\\
-\textbullet\ \textbf{CET-MAE}, \href{https://github.com/JackieWang9811/CET-MAE}{code}. Contrastive EEG-text masked autoencoder for transferable EEG-to-text decoding representations.
-
-\section*{Publications \hfill \normalfont\small C=Conference, J=Journal, P=Patent}
-\pub{C.1}{SpikCommander: A High-performance Spiking Transformer with Multi-view Learning for Efficient Speech Command Recognition}{\textbf{Jiaqi Wang}, Liutao Yu, Xiongri Shen, Sihang Guo, Chenlin Zhou, Leilei Zhao, Yi Zhong, Zhiguo Zhang*, Zhengyu Ma*.}{AAAI 2026 Main Track. \href{https://arxiv.org/abs/2511.07883v1}{Paper} \,|\, \href{https://github.com/JackieWang9811/SCommander}{Code}}
-\pub{C.2}{S\textsuperscript{2}M-Former: Spiking Symmetric Mixing Branchformer for Brain Auditory Attention Detection}{\textbf{Jiaqi Wang}, Zhengyu Ma*, Xiongri Shen, Chenlin Zhou, Leilei Zhao, Han Zhang, Yi Zhong, Siqi Cai, Zhenxi Song, Zhiguo Zhang*.}{NeurIPS 2025 Main Track. \href{https://arxiv.org/abs/2508.05164}{Paper} \,|\, \href{https://github.com/JackieWang9811/S2M-Former}{Code}}
-\pub{J.1}{Efficient Speech Command Recognition Leveraging Spiking Neural Network and Curriculum Learning-based Knowledge Distillation}{\textbf{Jiaqi Wang}, Liutao Yu, Liwei Huang, Chenlin Zhou, Han Zhang, Zhenxi Song, Min Zhang, Zhengyu Ma*, Zhiguo Zhang*.}{Neural Networks, 2025. \href{https://arxiv.org/abs/2412.12858}{Paper} \,|\, \href{https://github.com/JackieWang9811/SpikeSCR}{Code}}
-\pub{C.3}{Enhancing EEG-to-Text Decoding through Transferable Representations from Pre-trained Contrastive EEG-Text Masked Autoencoder}{\textbf{Jiaqi Wang}, Zhenxi Song*, Zhengyu Ma, Xipeng Qiu, Min Zhang, Zhiguo Zhang*.}{ACL 2024 Main Conference. \href{https://arxiv.org/abs/2402.17433}{Paper} \,|\, \href{https://github.com/JackieWang9811/CET-MAE}{Code}}
-\pub{J.2}{A multi-classification algorithm based on multi-domain information fusion for motor imagery BCI}{\textbf{Jiaqi Wang}, Wanzhong Chen, Mingyang Li*.}{Biomedical Signal Processing and Control, 2023. \href{https://www.sciencedirect.com/science/article/pii/S1746809422007066}{Paper}}
-\pub{P.1}{A human-like robot motion system and control method based on human body posture control}{\textbf{Jiaqi Wang}, Wanzhong Chen, Xiao Zheng.}{Granted Chinese Invention Patent, 2022. Patent No. ZL202110466880.1.}
-\pub{C.4}{Spikingformer: A Key Foundation Model for Spiking Neural Networks}{Chenlin Zhou, Liutao Yu, Zhaokun Zhou, Han Zhang, \textbf{Jiaqi Wang (5th)}, Zhengyu Ma, Huihui Zhou, Yonghong Tian.}{AAAI 2026 Oral. \href{https://openreview.net/forum?id=SmZTeHYlCa}{Paper}}
-\pub{J.3}{BrainCSD: A Hierarchical Consistency-Driven MoE Foundation Model for Unified Connectome Synthesis and Multitask Brain Trait Prediction}{Xiongri Shen, \textbf{Jiaqi Wang (2nd)}, Yi Zhong, Zhenxi Song, Leilei Zhao, Liling Li, Yichen Wei, Lingyan Liang, Shuqiang Wang, Baiying Lei, Demao Deng, Zhiguo Zhang.}{Information Fusion, 2026. \href{https://arxiv.org/abs/2511.05630}{Paper}}
-\pub{J.4}{Pattern-Aware Diffusion Synthesis of fMRI/dMRI with Tissue and Microstructural Refinement}{Xiongri Shen, \textbf{Jiaqi Wang (2nd)}, Yi Zhong, Zhenxi Song, Leilei Zhao, Yichen Wei, Lingyan Liang, Shuqiang Wang, Baiying Lei, Demao Deng, Zhiguo Zhang.}{Information Fusion, 2026. \href{https://arxiv.org/abs/2511.04963}{Paper}}
-\pub{C.5}{BrainECHO: Semantic Brain Signal Decoding through Vector-Quantized Spectrogram Reconstruction for Whisper-Enhanced Text Generation}{Jilong Li, Zhenxi Song, \textbf{Jiaqi Wang (3rd)}, Meishan Zhang, Honghai Liu, Min Zhang, Zhiguo Zhang.}{ACL 2025 Findings. \href{https://arxiv.org/abs/2410.14971}{Paper}}
-\pub{C.6}{Thread the Needle: Genomics-Guided Prompt-Bridged Attention Model for Survival Prediction of Glioma Based on MRI Images}{Yi Zhong, Xubin Zheng, Xiongri Shen, \textbf{Jiaqi Wang (4th)}, Leilei Zhao, Zhenxi Song, Zhiguo Zhang.}{MICCAI 2025.}
-
-\section*{Preprints}
-\textbullet\ Winner-Take-All Spiking Transformer for Language Modeling. Chenlin Zhou, Sihang Guo, \textbf{Jiaqi Wang (3rd)}, et al. \href{https://arxiv.org/abs/2604.11321}{arXiv}.\\
-\textbullet\ BiSpikCLM: Spiking Large Language Models with Causal Spiking Self-Attention and Spike-Form Knowledge Distillation. Sihang Guo, Chenlin Zhou, \textbf{Jiaqi Wang (3rd)}, et al. \href{https://arxiv.org/abs/2605.13859}{arXiv}.\\
-\textbullet\ Adaptive Spiking Neurons for Vision and Language Modeling. Chenlin Zhou, Sihang Guo, \textbf{Jiaqi Wang (3rd)}, et al. \href{https://arxiv.org/abs/2604.12365}{arXiv}.\\
-\textbullet\ Brain-Atlas-Guided Generative Counterfactual Attention for Explainable Cognitive Decline Diagnosis Using Multimodal Connectomes. Xiongri Shen, \textbf{Jiaqi Wang (2nd)}, et al. \href{https://arxiv.org/abs/2606.01237}{arXiv}.\\
-\textbullet\ Temporal-adaptive Weight Quantization for Spiking Neural Networks. Han Zhang, Qingyan Meng, \textbf{Jiaqi Wang (3rd)}, Baiyu Chen, Zhengyu Ma, Xiaopeng Fan. \href{https://arxiv.org/abs/2511.17567}{arXiv}.
-
-\section*{Experience}
-\textbullet\ \textbf{Selected Industry Research Experience}\hfill 2026\\
-Large-scale AI systems and real-world product scenarios.\\
-\textbullet\ \textbf{AI Engineer Intern, Huawei ICT (Optic Line)}\hfill Jun 2022 -- Aug 2022\\
-Worked on 3D computer vision, FTTR-related system development, and point-cloud processing.
-
-\section*{Honors and Awards}
 \begin{itemize}
-  \item Invited participant, Xiaohongshu REDstar Top Talent Program Technical Salon, 2026
-  \item Invited participant, Taobao/Taotian Star Program, 2026
-  \item Qianxin Social Scholarship, only four awardees in Jilin University, 2023
-  \item Excellent Master Graduate of Jilin University, Top 6\%, 2023
-  \item National Scholarship for Postgraduates, Top 6\%, 2022
-  \item Excellent Postgraduate of Jilin University, Top 4\%, 2021
-  \item Third Prize, ``Huawei Cup'' China Post-Graduate Mathematical Contest in Modeling, 2021
-  \item Outstanding Graduate of Northeast Electric Power University, 2020
+  \project{https://github.com/TheBrainLab/Awesome-Spiking-Neural-Networks}{Awesome Spiking Neural Networks}{Initiator and second contributor. I maintain a collection of SNN papers, code, and resources. \href{https://github.com/TheBrainLab/Awesome-Spiking-Neural-Networks/stargazers}{867 stars} as of December 2026.}
+  \project{https://github.com/JackieWang9811/SCommander}{SpikCommander}{A spiking Transformer that uses multi-view learning for speech command recognition.}
+  \project{https://github.com/JackieWang9811/S2M-Former}{S\textsuperscript{2}M-Former}{A spiking Branchformer for detecting auditory attention from EEG signals.}
+  \project{https://github.com/JackieWang9811/SpikeSCR}{SpikeSCR}{Curriculum-based knowledge distillation for efficient speech command recognition with SNNs.}
+  \project{https://github.com/JackieWang9811/CET-MAE}{CET-MAE}{A contrastive masked autoencoder that learns transferable representations for EEG-to-text decoding.}
 \end{itemize}
 
-\section*{Academic Services}
-\service{Conference Reviewer}{AAAI 2027; NeurIPS 2026; AAAI 2026; ACL ARR 2025--2026; ICLR 2025--2026; ICME 2025--2026; ACM MM 2024/2026; ICASSP 2023/2026.}\\
-\service{Journal Reviewer}{IEEE TCSVT; Neurocomputing; Neuromorphic Computing and Engineering; IEEE TNSRE; IEEE TIM; Biomedical Signal Processing and Control.}
+\section*{First-Author Papers \hfill \normalfont\small 14 papers published or accepted, including 5 as first author}
+\pub{C.1}{SpikCommander: A High-performance Spiking Transformer with Multi-view Learning for Efficient Speech~Command~Recognition}
+  {\textbf{Jiaqi Wang}, Liutao Yu, Xiongri Shen, Sihang Guo, Chenlin Zhou, Leilei Zhao, Yi Zhong, Zhiguo Zhang*, Zhengyu Ma*.}
+  {AAAI 2026 Main Track. \href{https://arxiv.org/abs/2511.07883v1}{Paper} \,|\, \href{https://github.com/JackieWang9811/SCommander}{Code}}
+\pub{C.2}{S\textsuperscript{2}M-Former: Spiking Symmetric Mixing Branchformer for Brain Auditory Attention Detection}
+  {\textbf{Jiaqi Wang}, Zhengyu Ma*, Xiongri Shen, Chenlin Zhou, Leilei Zhao, Han Zhang, Yi Zhong, Siqi Cai, Zhenxi~Song, Zhiguo~Zhang*.}
+  {NeurIPS 2025 Main Track. \href{https://arxiv.org/abs/2508.05164}{Paper} \,|\, \href{https://github.com/JackieWang9811/S2M-Former}{Code}}
+\pub{J.1}{Efficient Speech Command Recognition Leveraging Spiking Neural Network and Curriculum Learning-based Knowledge Distillation}
+  {\textbf{Jiaqi Wang}, Liutao Yu, Liwei Huang, Chenlin Zhou, Han Zhang, Zhenxi~Song, Min Zhang, Zhengyu Ma*, Zhiguo~Zhang*.}
+  {Neural Networks 2025. \href{https://arxiv.org/abs/2412.12858}{Paper} \,|\, \href{https://github.com/JackieWang9811/SpikeSCR}{Code}}
+\pub{C.3}{Enhancing EEG-to-Text Decoding through Transferable Representations from Pre-trained Contrastive EEG-Text Masked Autoencoder}
+  {\textbf{Jiaqi Wang}, Zhenxi Song*, Zhengyu Ma, Xipeng Qiu, Min Zhang, Zhiguo~Zhang*.}
+  {ACL 2024 Main Conference. \href{https://arxiv.org/abs/2402.17433}{Paper} \,|\, \href{https://github.com/JackieWang9811/CET-MAE}{Code}}
+\pub{J.2}{A multi-classification algorithm based on multi-domain information fusion for motor~imagery~BCI}
+  {\textbf{Jiaqi Wang}, Wanzhong Chen, Mingyang Li*.}
+  {Biomedical Signal Processing and Control 2023. \href{https://www.sciencedirect.com/science/article/pii/S1746809422007066}{Paper}}
+
+\section*{Granted Patent}
+\pub{P.1}{A human-like robot motion system and control method based on human body posture control}
+  {\textbf{Jiaqi Wang}, Wanzhong Chen, Xiao Zheng.}
+  {Chinese invention patent ZL202110466880.1, granted August 2022.}
+
+\newpage
+\renewcommand{\arraystretch}{0.97}
+\section*{Co-authored Papers \hfill \normalfont\small 9 published or accepted \enspace|\enspace C: Conference \enspace J: Journal}
+\coauthor{C.4}{When Weak Attention Goes Silent: Repairing Context-Amplified Attention Distortion in Spiking Language~Models}
+  {Sihang Guo, Chenlin Zhou, \textbf{Jiaqi Wang (3rd)}, Qingyan Meng, Zhengyu Ma.}
+  {ICLR 2027}{https://openreview.net/forum?id=0zJ8SGJr0a}
+\coauthor{C.5}{Softmax-Free Spiking Transformers for Language Modeling via Winner-Take-All Attention}
+  {Chenlin Zhou, Sihang Guo, \textbf{Jiaqi Wang (3rd)}, Dongyang Ma, Kaiwei Che, Baiyu Chen, Qingyan Meng, Zhengyu Ma, Yonghong~Tian.}
+  {ICLR 2027}{https://openreview.net/forum?id=dkrS44C3mg}
+\coauthor{C.6}{No One-Size-Fits-All: Context-Aware Neuronal Differentiation for Fully Spike-Driven LLM~Conversion}
+  {Sihang Guo, Chenlin Zhou, \textbf{Jiaqi Wang (3rd)}, Qingyan Meng, Zhengyu Ma.}
+  {AAAI 2027}{https://openreview.net/forum?id=HYMD20mU78}
+\coauthor{J.3}{NeuroAlign: Hierarchical multimodal fusion of dynamic and structural neuroimaging for MCI~analysis}
+  {Xiongri Shen, Zhenxi~Song, \textbf{Jiaqi Wang (3rd)}, Yi Zhong, Leilei Zhao, Chenqi Xu, Linling Li, Yichen Wei, Lingyan Liang, Demao Deng, Luping Song, Ping Luan, Ahmed M. Anter, Shuqiang Wang, Baiying Lei, Zhiguo~Zhang.}
+  {Information Fusion 2027}{https://doi.org/10.1016/j.inffus.2026.104705}
+\coauthor{C.7}{Spikingformer: A Key Foundation Model for Spiking Neural Networks}
+  {Chenlin Zhou, Liutao Yu, Zhaokun Zhou, Han Zhang, \textbf{Jiaqi Wang (5th)}, Zhengyu Ma, Huihui Zhou, Yonghong~Tian.}
+  {AAAI 2026 Oral}{https://openreview.net/forum?id=SmZTeHYlCa}
+\coauthor{J.4}{BrainCSD: a hierarchical consistency-driven MoE framework for connectome synthesis and multitask brain~trait~prediction}
+  {Xiongri Shen, \textbf{Jiaqi Wang (2nd)}, Zhenxi~Song, Yi Zhong, Leilei Zhao, Liling Li, Yichen Wei, Lingyan Liang, Demao Deng, Kaiming Dong, Shuqiang Wang, Baiying Lei, Zhiguo~Zhang.}
+  {npj Digital Medicine 2026}{https://doi.org/10.1038/s41746-026-03237-6}
+\coauthor{J.5}{Pattern-Aware Diffusion Synthesis of fMRI/dMRI with Tissue and Microstructural Refinement}
+  {Xiongri Shen, \textbf{Jiaqi Wang (2nd)}, Yi Zhong, Zhenxi~Song, Leilei Zhao, Yichen Wei, Lingyan Liang, Shuqiang Wang, Baiying Lei, Demao Deng, Zhiguo~Zhang.}
+  {Information Fusion 2026}{https://arxiv.org/abs/2511.04963}
+\coauthor{C.8}{BrainECHO: Semantic Brain Signal Decoding through Vector-Quantized Spectrogram Reconstruction for Whisper-Enhanced Text Generation}
+  {Jilong Li, Zhenxi~Song, \textbf{Jiaqi Wang (3rd)}, Meishan Zhang, Honghai Liu, Min Zhang, Zhiguo~Zhang.}
+  {ACL 2025 Findings}{https://aclanthology.org/2025.findings-acl.142/}
+\coauthor{C.9}{Thread the Needle: Genomics-Guided Prompt-Bridged Attention Model for Survival Prediction of Glioma Based on MRI Images}
+  {Yi Zhong, Xubin Zheng, Xiongri Shen, \textbf{Jiaqi Wang (4th)}, Leilei Zhao, Zhenxi~Song, Zhiguo~Zhang.}
+  {MICCAI 2025}{https://papers.miccai.org/miccai-2025/0927-Paper3661.html}
+
+\section*{Selected Submissions \hfill \normalfont\small 4 preprints shown; approximately 10 manuscripts under review}
+\submission{S.1}{BiSpikCLM: Spiking Large Language Models with Causal Spiking Self-Attention and Spike-Form Knowledge Distillation}
+  {Sihang Guo, Chenlin Zhou, \textbf{Jiaqi Wang (3rd)}, Kehai Chen, Qingyan Meng, Zhengyu Ma.}{https://arxiv.org/abs/2605.13859}
+\submission{S.2}{Adaptive Spiking Neurons for Vision and Language Modeling}
+  {Chenlin Zhou, Sihang Guo, \textbf{Jiaqi Wang (3rd)}, Dongyang Ma, Jin Cheng, Qingyan Meng, Zhengyu Ma, Yonghong~Tian.}{https://arxiv.org/abs/2604.12365}
+\submission{S.3}{Brain-Atlas-Guided Generative Counterfactual Attention for Explainable Cognitive Decline Diagnosis Using Multimodal Connectomes}
+  {Xiongri Shen, \textbf{Jiaqi Wang (2nd)}, Zhenxi~Song, Yi Zhong, Leilei Zhao, Xin He, Baiying Lei, Zhiguo~Zhang.}{https://arxiv.org/abs/2606.01237}
+\submission{S.4}{Temporal-adaptive Weight Quantization for Spiking Neural Networks}
+  {Han Zhang, Qingyan Meng, \textbf{Jiaqi Wang (3rd)}, Baiyu Chen, Zhengyu Ma, Xiaopeng Fan.}{https://arxiv.org/abs/2511.17567}
+
+\section*{Academic Service}
+\raggedright
+\textbf{Conference reviewer:} AAAI 2026--2027; NeurIPS 2026; ACL ARR 2025--2026 (year-round); ICLR 2025--2026; \mbox{ICME 2025--2026}; ACM MM 2024 and 2026; ICASSP 2023 and 2026.\\
+\textbf{Journal reviewer:} IEEE TCSVT; Neurocomputing; Neuromorphic Computing and Engineering; IEEE TNSRE; IEEE~TIM; Biomedical Signal Processing and Control.
+
+\section*{Honors and Awards}
+\begin{itemize}[itemsep=0pt]
+  \item Invited to the Xiaomi Top Talent Technical Salon (Shenzhen), Xiaohongshu REDstar Technical Salon, and the Taobao/Taotian Star Program, 2026.
+  \item Qianxin Social Scholarship, one of four recipients at Jilin University, 2023.
+  \item Excellent Master's Graduate, Jilin University (top 6\%), 2023.
+  \item National Scholarship for Postgraduates (top 6\%), 2022.
+  \item Excellent Postgraduate, Jilin University (top 4\%), 2021.
+  \item Third Prize, 18th Huawei Cup China Postgraduate Mathematical Contest in Modeling, 2021.
+  \item Jilin University: Second Prize for Excellent Postgraduates (2021, 2022) and Postgraduate Scholarship (2020, 2021).
+  \item Outstanding Graduate, Northeast Electric Power University (NEEPU), 2020.
+  \item Outstanding Student and First-Class Scholarship for Outstanding Students, NEEPU, 2019.
+\end{itemize}
 
 \end{document}
