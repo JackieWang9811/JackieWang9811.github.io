@@ -154,6 +154,12 @@ S&sup2;M-Former: Spiking Symmetric Mixing Branchformer for Brain Auditory Attent
 
 📖 **Co-authored Publications**
 
+- <span style="display:inline-block; background-color:#00369F; color:#fff; padding:0px 7px; margin-right:5px; font-size:13px;">ICLR 2027</span> [When Weak Attention Goes Silent: Repairing Context-Amplified Attention Distortion in Spiking Language Models](https://openreview.net/forum?id=0zJ8SGJr0a),
+ Sihang Guo, Chenlin Zhou, <ins>**Jiaqi Wang (3rd)**</ins>, Qingyan Meng, Zhengyu Ma
+
+- <span style="display:inline-block; background-color:#00369F; color:#fff; padding:0px 7px; margin-right:5px; font-size:13px;">ICLR 2027</span> [Softmax-Free Spiking Transformers for Language Modeling via Winner-Take-All Attention](https://openreview.net/forum?id=dkrS44C3mg),
+ Chenlin Zhou, Sihang Guo, <ins>**Jiaqi Wang (3rd)**</ins>, Dongyang Ma, Kaiwei Che, Baiyu Chen, Qingyan Meng, Zhengyu Ma, Yonghong Tian. [arXiv](https://arxiv.org/abs/2604.11321)
+
 - <span style="display:inline-block; background-color:#00369F; color:#fff; padding:0px 7px; margin-right:5px; font-size:13px;">AAAI 2027</span> [No One-Size-Fits-All: Context-Aware Neuronal Differentiation for Fully Spike-Driven LLM Conversion](https://openreview.net/forum?id=HYMD20mU78),
  Sihang Guo, Chenlin Zhou, <ins>**Jiaqi Wang (3rd)**</ins>, Qingyan Meng, Zhengyu Ma
 
@@ -171,9 +177,6 @@ S&sup2;M-Former: Spiking Symmetric Mixing Branchformer for Brain Auditory Attent
 
 - <span style="display:inline-block; background-color:#00369F; color:#fff; padding:0px 7px; margin-right:5px; font-size:13px;">MICCAI 2025</span> [Thread the Needle: Genomics-Guided Prompt-Bridged Attention Model for Survival Prediction of Glioma Based on MRI Images](https://arxiv.org/abs/2410.14971),
 Yi Zhong, Xubin Zheng, Xiongri Shen, <ins>**Jiaqi Wang (4th)**</ins>, Leilei Zhao, Zhenxi Song, Zhiguo Zhang
-
-- <span style="display:inline-block; background-color:#00369F; color:#fff; padding:0px 7px; margin-right:5px; font-size:13px;">ArXiv</span> [Winner-Take-All Spiking Transformer for Language Modeling](https://arxiv.org/abs/2604.11321),
- Chenlin Zhou, Sihang Guo, <ins>**Jiaqi Wang (3rd)**</ins>, Dongyang Ma, Kaiwei Che, Baiyu Chen, Qingyan Meng, Zhengyu Ma, Yonghong Tian
 
 - <span style="display:inline-block; background-color:#00369F; color:#fff; padding:0px 7px; margin-right:5px; font-size:13px;">ArXiv</span> [BiSpikCLM: Spiking Large Language Models with Causal Spiking Self-Attention and Spike-Form Knowledge Distillation](https://arxiv.org/abs/2605.13859),
  Sihang Guo, Chenlin Zhou, <ins>**Jiaqi Wang (3rd)**</ins>, Kehai Chen, Qingyan Meng, Zhengyu Ma
