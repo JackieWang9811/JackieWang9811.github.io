@@ -36,13 +36,27 @@ I received my M.Eng. degree in Control Science and Engineering from [Jilin Unive
 
 ---
 
-### 🔍 Research Interests
-
-My research mainly focuses on:
-- **Brain-inspired Computing**, with a focus on **Spiking Neural Networks (SNN)**
-- **Temporal & Sequential Modeling**, especially for cognition-inspired and recommendation scenarios
-- **Efficient Speech and Language Models for Edge AI**, targeting lightweight, low-power, and high-performance networks
-- **Neural/Speech Signal Decoding**, including EEG, ECG, EMG, and auditory attention/cognition
+<section class="research-band" aria-labelledby="-research-interests">
+  <h3 id="-research-interests">🔍 Research Interests</h3>
+  <ul role="list">
+    <li>
+      <i class="fas fa-brain" aria-hidden="true"></i>
+      <div><strong>Brain-inspired Computing</strong>Spiking neural networks (SNNs)</div>
+    </li>
+    <li>
+      <i class="fas fa-stream" aria-hidden="true"></i>
+      <div><strong>Temporal &amp; Sequential Modeling</strong>Cognition-inspired models and recommender systems</div>
+    </li>
+    <li>
+      <i class="fas fa-microchip" aria-hidden="true"></i>
+      <div><strong>Speech and Language Models for Edge AI</strong>Lightweight models for fast, low-power inference</div>
+    </li>
+    <li>
+      <i class="fas fa-headphones" aria-hidden="true"></i>
+      <div><strong>Neural and Speech Signal Decoding</strong>EEG, ECG, EMG, auditory attention and cognition</div>
+    </li>
+  </ul>
+</section>
 
 <section class="collaboration" aria-labelledby="-call-for-collaboration">
   <div class="collaboration__header">
@@ -130,70 +144,65 @@ My research mainly focuses on:
 ## 🎓 Education
 {: #education .section-title }
 
-<div class="edu-container">
-
-  <!-- PhD -->
-  <div class="edu-item">
-    <div class="edu-left">
-      <img src="../images/logo_hitsz.png" class="edu-logo">
-      <img src="../images/logo_pcl.png" class="edu-logo">
+<ul class="profile-list education-list" aria-labelledby="education" role="list">
+  <li>
+    <div class="edu-logos">
+      <img src="../images/logo_hitsz.png" alt="" width="48" height="48">
+      <img src="../images/logo_pcl.png" alt="" width="48" height="48">
     </div>
-    <div class="edu-text">
-      <strong>Harbin Institute of Technology, Shenzhen (HITSZ) & Pengcheng Laboratory (PCL)</strong>  
-      <br> Ph.D. in Computer Science and Technology (Joint Program)  
-      <br> 2023 – Present
+    <div><strong>Harbin Institute of Technology, Shenzhen (HITSZ) &amp; Pengcheng Laboratory (PCL)</strong>Ph.D. in Computer Science and Technology (Joint Program)</div>
+    <span class="profile-period">2023 – Present</span>
+  </li>
+  <li>
+    <div class="edu-logos">
+      <img src="../images/logo_jlu.png" alt="" width="48" height="48">
     </div>
-  </div>
-
-  <!-- Master -->
-  <div class="edu-item">
-    <div class="edu-left">
-      <img src="../images/logo_jlu.png" class="edu-logo">
+    <div><strong>Jilin University (JLU)</strong>M.Eng. in Control Science and Engineering</div>
+    <span class="profile-period">2020 – 2023</span>
+  </li>
+  <li>
+    <div class="edu-logos">
+      <img src="../images/logo_neepu.png" alt="" width="48" height="48">
     </div>
-    <div class="edu-text">
-      <strong>Jilin University (JLU)</strong>  
-      <br> M.Eng. in Control Science and Engineering  
-      <br> 2020 – 2023
-    </div>
-  </div>
-
-  <!-- Bachelor -->
-  <div class="edu-item">
-    <div class="edu-left">
-      <img src="../images/logo_neepu.png" class="edu-logo">
-    </div>
-    <div class="edu-text">
-      <strong>Northeast Electric Power University (NEEPU)</strong>  
-      <br> B.Eng. in Automation  
-      <br> 2016 – 2020
-    </div>
-  </div>
-
-</div>
+    <div><strong>Northeast Electric Power University (NEEPU)</strong>B.Eng. in Automation</div>
+    <span class="profile-period">2016 – 2020</span>
+  </li>
+</ul>
 
 ## 📚 Academic Service
 {: #academic-service .section-title }
 
-I have experience in reviewing for high-impact AI conferences and journals, including:
-
-**Conferences:** AAAI 2027; NeurIPS 2026; AAAI 2026; ACL ARR 2026/25 (whole year); ICLR 2026/25; ICME 2026/25; ACM MM 2026/24; ICASSP 2026/23.<br>
-**Journals:** IEEE TCSVT; Neurocomputing; Neuromorphic Computing and Engineering; IEEE TNSRE; IEEE TIM; Biomedical Signal Processing and Control, et al.
+<dl class="profile-list service-list" aria-labelledby="academic-service">
+  <div>
+    <dt>Conference reviews</dt>
+    <dd>AAAI&nbsp;2027; NeurIPS&nbsp;2026; AAAI&nbsp;2026; ACL&nbsp;ARR&nbsp;2026/25 (whole year); ICLR&nbsp;2026/25; ICME&nbsp;2026/25; ACM&nbsp;MM&nbsp;2026/24; ICASSP&nbsp;2026/23.</dd>
+  </div>
+  <div>
+    <dt>Journal reviews</dt>
+    <dd>IEEE&nbsp;TCSVT; Neurocomputing; Neuromorphic Computing and Engineering; IEEE&nbsp;TNSRE; IEEE&nbsp;TIM; Biomedical Signal Processing and Control, et al.</dd>
+  </div>
+</dl>
 
 ## 🔭 Open Source Projects
 {: #open-source-projects .section-title }
 
-🧠 [Awesome Spiking Neural Networks](https://github.com/TheBrainLab/Awesome-Spiking-Neural-Networks) (<span data-github-stars="TheBrainLab/Awesome-Spiking-Neural-Networks">{{ site.data.profile_metrics.project_stars["TheBrainLab/Awesome-Spiking-Neural-Networks"] }}</span> stars)<br>
-[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/TheBrainLab/Awesome-Spiking-Neural-Networks)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](http://makeapullrequest.com)
-
-I initiated and maintain this curated SNN paper/code/resource list as the project's second contributor. PRs for missing SNN papers are welcome.
+{% include awesome-snn.html %}
 
 
 ## 🏢 Work Experience
 {: #work-experience .section-title }
 
-- Intern, **ByteDance**, focusing on sequence modeling for large-scale recommendation systems
-- Jun 2022 – Aug 2022, AI Engineer Intern, **Huawei ICT (Optic Line)**, 3D Computer Vision & FTTR
+<ol class="work-timeline" aria-labelledby="work-experience" role="list">
+  <li>
+    <strong>ByteDance</strong>
+    <span>Intern, sequence modeling for large-scale recommendation systems</span>
+  </li>
+  <li>
+    <strong>Huawei ICT (Optic Line)</strong>
+    <span class="profile-period">Jun 2022 – Aug 2022</span>
+    <span>AI Engineer Intern, 3D computer vision &amp; FTTR</span>
+  </li>
+</ol>
 
 
 ## ⭐ Awards
@@ -273,38 +282,6 @@ body, .page__content {
 .page__content ul {
   margin-top: 4px;
   margin-bottom: 8px;
-}
-
-/* Education 布局 */
-.edu-container {
-  display: flex;
-  flex-direction: column;
-  gap: 18px;
-  margin-top: 10px;
-}
-
-.edu-item {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-}
-
-.edu-left {
-  width: 140px;
-  display: flex;
-  gap: 10px;
-  justify-content: flex-start;
-}
-
-.edu-logo {
-  width: 55px;
-  height: 55px;
-  object-fit: contain;
-}
-
-.edu-text {
-  font-size: 17px;
-  line-height: 1.4;
 }
 
 .project-grid {

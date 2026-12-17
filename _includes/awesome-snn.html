@@ -1,0 +1,23 @@
+{% assign snn_repo = "TheBrainLab/Awesome-Spiking-Neural-Networks" %}
+<article class="oss-project" aria-labelledby="snn-project">
+  <header>
+    <h3 id="snn-project">
+      <a href="https://github.com/{{ snn_repo }}"><i class="fab fa-github" aria-hidden="true"></i> Awesome Spiking Neural Networks</a>
+    </h3>
+    <a class="oss-stars" href="https://github.com/{{ snn_repo }}/stargazers">
+      <i class="fas fa-star" aria-hidden="true"></i>
+      <span data-github-stars="{{ snn_repo }}">{{ site.data.profile_metrics.project_stars[snn_repo] }}</span> stars
+    </a>
+  </header>
+  <p>
+    {% if page.lang == "zh-CN" %}
+      作为发起人和第二贡献者，我持续整理脉冲神经网络论文、代码和相关资源。欢迎通过 PR 补充论文。
+    {% else %}
+      I started this collection of SNN papers, code, and resources and maintain it as the second contributor. Pull requests are welcome.
+    {% endif %}
+  </p>
+  <div class="oss-badges">
+    <a href="https://github.com/{{ snn_repo }}"><img alt="Awesome" width="110" height="20" src="https://raw.githubusercontent.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg"></a>
+    <a href="https://makeapullrequest.com"><img alt="PRs Welcome" width="90" height="20" src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square"></a>
+  </div>
+</article>

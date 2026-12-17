@@ -33,13 +33,27 @@ lang: zh-CN
 
 ---
 
-### 🔍 研究方向
-
-我的研究主要关注：
-- **类脑计算**，重点关注**脉冲神经网络（SNN）**
-- **时序与序列建模**，尤其关注认知启发场景和推荐系统场景
-- **面向端侧 AI 的高效语音与语言模型**，探索轻量级、低功耗、高性能网络
-- **神经/语音信号解码**，包括 EEG、ECG、EMG 以及听觉注意/认知建模
+<section class="research-band" aria-labelledby="-研究方向">
+  <h3 id="-研究方向">🔍 研究方向</h3>
+  <ul role="list">
+    <li>
+      <i class="fas fa-brain" aria-hidden="true"></i>
+      <div><strong>类脑计算</strong>脉冲神经网络（SNN）</div>
+    </li>
+    <li>
+      <i class="fas fa-stream" aria-hidden="true"></i>
+      <div><strong>时序与序列建模</strong>认知启发模型与推荐系统</div>
+    </li>
+    <li>
+      <i class="fas fa-microchip" aria-hidden="true"></i>
+      <div><strong>面向端侧 AI 的语音与语言模型</strong>轻量化网络与低功耗、高性能推理</div>
+    </li>
+    <li>
+      <i class="fas fa-headphones" aria-hidden="true"></i>
+      <div><strong>神经与语音信号解码</strong>EEG、ECG、EMG 信号解码及听觉注意与认知建模</div>
+    </li>
+  </ul>
+</section>
 
 <section class="collaboration" aria-labelledby="-合作交流">
   <div class="collaboration__header">
@@ -127,67 +141,65 @@ lang: zh-CN
 ## 🎓 教育经历
 {: #education .section-title }
 
-<div class="edu-container">
-
-  <div class="edu-item">
-    <div class="edu-left">
-      <img src="../images/logo_hitsz.png" class="edu-logo" alt="HITSZ logo">
-      <img src="../images/logo_pcl.png" class="edu-logo" alt="PCL logo">
+<ul class="profile-list education-list" aria-labelledby="education" role="list">
+  <li>
+    <div class="edu-logos">
+      <img src="../images/logo_hitsz.png" alt="" width="48" height="48">
+      <img src="../images/logo_pcl.png" alt="" width="48" height="48">
     </div>
-    <div class="edu-text">
-      <strong>哈尔滨工业大学（深圳）& 鹏城实验室</strong>  
-      <br> 计算机科学与技术博士研究生（联合培养）  
-      <br> 2023 至今
+    <div><strong>哈尔滨工业大学（深圳）与鹏城实验室</strong>计算机科学与技术博士在读（联合培养）</div>
+    <span class="profile-period">2023 至今</span>
+  </li>
+  <li>
+    <div class="edu-logos">
+      <img src="../images/logo_jlu.png" alt="" width="48" height="48">
     </div>
-  </div>
-
-  <div class="edu-item">
-    <div class="edu-left">
-      <img src="../images/logo_jlu.png" class="edu-logo" alt="JLU logo">
+    <div><strong>吉林大学</strong>控制科学与工程硕士</div>
+    <span class="profile-period">2020 至 2023</span>
+  </li>
+  <li>
+    <div class="edu-logos">
+      <img src="../images/logo_neepu.png" alt="" width="48" height="48">
     </div>
-    <div class="edu-text">
-      <strong>吉林大学</strong>  
-      <br> 控制科学与工程硕士  
-      <br> 2020 至 2023
-    </div>
-  </div>
-
-  <div class="edu-item">
-    <div class="edu-left">
-      <img src="../images/logo_neepu.png" class="edu-logo" alt="NEEPU logo">
-    </div>
-    <div class="edu-text">
-      <strong>东北电力大学</strong>  
-      <br> 自动化学士  
-      <br> 2016 至 2020
-    </div>
-  </div>
-
-</div>
+    <div><strong>东北电力大学</strong>自动化学士</div>
+    <span class="profile-period">2016 至 2020</span>
+  </li>
+</ul>
 
 ## 📚 学术服务
 {: #academic-service .section-title }
 
-我曾担任多个高水平 AI 会议与期刊的审稿人，包括：
-
-**会议：** AAAI 2027; NeurIPS 2026; AAAI 2026; ACL ARR 2026/25（全年）; ICLR 2026/25; ICME 2026/25; ACM MM 2026/24; ICASSP 2026/23。<br>
-**期刊：** IEEE TCSVT; Neurocomputing; Neuromorphic Computing and Engineering; IEEE TNSRE; IEEE TIM; Biomedical Signal Processing and Control, et al.
+<dl class="profile-list service-list" aria-labelledby="academic-service" lang="zh-CN">
+  <div>
+    <dt>会议审稿</dt>
+    <dd>AAAI&nbsp;2027；NeurIPS&nbsp;2026；AAAI&nbsp;2026；ACL&nbsp;ARR&nbsp;2026/25（全年）；ICLR&nbsp;2026/25；ICME&nbsp;2026/25；ACM&nbsp;MM&nbsp;2026/24；ICASSP&nbsp;2026/23。</dd>
+  </div>
+  <div>
+    <dt>期刊审稿</dt>
+    <dd>IEEE&nbsp;TCSVT；Neurocomputing；Neuromorphic Computing and Engineering；IEEE&nbsp;TNSRE；IEEE&nbsp;TIM；Biomedical Signal Processing and Control 等。</dd>
+  </div>
+</dl>
 
 ## 🔭 开源项目
 {: #open-source-projects .section-title }
 
-🧠 [Awesome Spiking Neural Networks](https://github.com/TheBrainLab/Awesome-Spiking-Neural-Networks)（<span data-github-stars="TheBrainLab/Awesome-Spiking-Neural-Networks">{{ site.data.profile_metrics.project_stars["TheBrainLab/Awesome-Spiking-Neural-Networks"] }}</span> stars）<br>
-[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/TheBrainLab/Awesome-Spiking-Neural-Networks)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](http://makeapullrequest.com)
-
-我作为该项目发起人与第二贡献者，持续维护这个 SNN 论文、代码与资源列表；欢迎通过 pull request 补充尚未收录的 SNN 论文。
+{% include awesome-snn.html %}
 
 
 ## 🏢 工作经历
 {: #work-experience .section-title }
 
-- **字节跳动**实习生，研究方向为大规模推荐系统中的序列建模
-- 2022.06 至 2022.08，华为 ICT（Optic Line）AI 工程师实习生，研究方向为 3D 计算机视觉与 FTTR
+<ol class="work-timeline" aria-labelledby="work-experience" role="list">
+  <li>
+    <strong>字节跳动</strong>
+    <span>实习生，研究方向为大规模推荐系统中的序列建模</span>
+  </li>
+  <li>
+    <strong>华为 ICT（Optic Line）</strong>
+    <span class="profile-period">2022.06 至 2022.08</span>
+    <span>AI 工程师实习生，研究方向为 3D 计算机视觉与 FTTR</span>
+  </li>
+</ol>
 
 
 ## ⭐ 奖励荣誉
@@ -261,37 +273,6 @@ body, .page__content {
 .page__content ul {
   margin-top: 4px;
   margin-bottom: 8px;
-}
-
-.edu-container {
-  display: flex;
-  flex-direction: column;
-  gap: 18px;
-  margin-top: 10px;
-}
-
-.edu-item {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-}
-
-.edu-left {
-  width: 140px;
-  display: flex;
-  gap: 10px;
-  justify-content: flex-start;
-}
-
-.edu-logo {
-  width: 55px;
-  height: 55px;
-  object-fit: contain;
-}
-
-.edu-text {
-  font-size: 17px;
-  line-height: 1.4;
 }
 
 .project-grid {
