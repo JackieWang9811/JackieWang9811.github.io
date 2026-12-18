@@ -132,11 +132,11 @@
 
 .service-list > div {
   align-items: baseline;
-  grid-template-columns: 10em minmax(0, 1fr);
+  grid-template-columns: 12em minmax(0, 1fr);
 }
 
 .service-list:lang(zh) > div {
-  grid-template-columns: 5em minmax(0, 1fr);
+  grid-template-columns: 6.25em minmax(0, 1fr);
 }
 
 .page__content .service-list dt,
@@ -153,7 +153,7 @@
 .conference-reviews {
   display: flex;
   flex-wrap: wrap;
-  gap: 4px 20px;
+  gap: 4px 14px;
   font-variant-numeric: tabular-nums;
 }
 
@@ -206,7 +206,7 @@
 .work-timeline {
   list-style: none;
   padding: 0;
-  margin: 16px 0 0 6px;
+  margin: 16px 0 0;
 }
 
 .work-timeline li {
@@ -215,7 +215,7 @@
   grid-template-columns: 1fr auto;
   gap: 3px 14px;
   margin: 0;
-  padding: 0 0 20px 22px;
+  padding: 0 0 20px 54px;
   break-inside: avoid;
 }
 
@@ -227,24 +227,16 @@
   content: "";
   position: absolute;
   border-left: 2px solid #ccdbea;
-  top: 12px;
-  bottom: -12px;
+  left: 19px;
+  top: 51px;
+  bottom: 1px;
 }
 
-.work-timeline li::after {
-  content: "";
+.work-timeline img {
   position: absolute;
-  top: 7px;
-  left: -4px;
-  width: 10px;
-  height: 10px;
-  border: 2px solid #245ab3;
-  border-radius: 50%;
-  background: white;
-}
-
-.work-timeline li:first-child::after {
-  background: #245ab3;
+  top: 5px;
+  left: 0;
+  object-fit: contain;
 }
 
 .work-timeline li > :last-child {

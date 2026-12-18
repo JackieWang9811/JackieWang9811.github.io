@@ -177,8 +177,8 @@ lang: zh-CN
     {% include conference-reviews.html %}
   </div>
   <div>
-    <dt>期刊审稿</dt>
-    <dd>IEEE&nbsp;TCSVT；Neurocomputing；Neuromorphic Computing and Engineering；IEEE&nbsp;TNSRE；IEEE&nbsp;TIM；Biomedical Signal Processing and Control 等。</dd>
+    <dt>部分期刊审稿</dt>
+    <dd>IEEE&nbsp;TCSVT；IEEE&nbsp;TIM；IEEE&nbsp;TNSRE；Neurocomputing；Neuromorphic Computing and Engineering；Biomedical Signal Processing and Control。</dd>
   </div>
 </dl>
 
@@ -193,11 +193,13 @@ lang: zh-CN
 
 <ol class="work-timeline" aria-labelledby="work-experience" role="list">
   <li>
-    <strong>字节跳动</strong>
+    <img src="../images/logo_bytedance.png" alt="" width="40" height="40">
+    <strong>字节跳动（抖音）</strong>
     <span class="profile-period">2026.05 至 2026.11</span>
     <span>实习生，研究方向为大规模推荐系统中的序列建模</span>
   </li>
   <li>
+    <img src="../images/logo_huawei.svg" alt="" width="40" height="40">
     <strong>华为 ICT（Optic Line）</strong>
     <span class="profile-period">2022.06 至 2022.08</span>
     <span>AI 工程师实习生，研究方向为 3D 计算机视觉与 FTTR</span>

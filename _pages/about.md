@@ -180,8 +180,8 @@ I received my M.Eng. degree in Control Science and Engineering from [Jilin Unive
     {% include conference-reviews.html %}
   </div>
   <div>
-    <dt>Journal reviews</dt>
-    <dd>IEEE&nbsp;TCSVT; Neurocomputing; Neuromorphic Computing and Engineering; IEEE&nbsp;TNSRE; IEEE&nbsp;TIM; Biomedical Signal Processing and Control, et al.</dd>
+    <dt>Selected Journal Reviews</dt>
+    <dd>IEEE&nbsp;TCSVT; IEEE&nbsp;TIM; IEEE&nbsp;TNSRE; Neurocomputing; Neuromorphic Computing and Engineering; Biomedical Signal Processing and Control.</dd>
   </div>
 </dl>
 
@@ -196,11 +196,13 @@ I received my M.Eng. degree in Control Science and Engineering from [Jilin Unive
 
 <ol class="work-timeline" aria-labelledby="work-experience" role="list">
   <li>
-    <strong>ByteDance</strong>
+    <img src="../images/logo_bytedance.png" alt="" width="40" height="40">
+    <strong>ByteDance (Douyin)</strong>
     <span class="profile-period">May 2026 – Nov 2026</span>
     <span>Intern, sequence modeling for large-scale recommendation systems</span>
   </li>
   <li>
+    <img src="../images/logo_huawei.svg" alt="" width="40" height="40">
     <strong>Huawei ICT (Optic Line)</strong>
     <span class="profile-period">Jun 2022 – Aug 2022</span>
     <span>AI Engineer Intern, 3D computer vision &amp; FTTR</span>
