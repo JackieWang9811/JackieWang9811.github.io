@@ -51,7 +51,7 @@ I received my M.Eng. degree in Control Science and Engineering from [Jilin Unive
     </li>
     <li>
       <i class="fas fa-microchip" aria-hidden="true"></i>
-      <div><strong>Speech and Language Models for Edge AI</strong>Lightweight models for fast, low-power inference</div>
+      <div><strong>Model Sparsification and Inference Acceleration for Edge AI</strong>Reducing latency and energy use in speech and language models</div>
     </li>
     <li>
       <i class="fas fa-headphones" aria-hidden="true"></i>

@@ -48,7 +48,7 @@ lang: zh-CN
     </li>
     <li>
       <i class="fas fa-microchip" aria-hidden="true"></i>
-      <div><strong>面向端侧 AI 的语音与语言模型</strong>轻量化网络与低功耗、高性能推理</div>
+      <div><strong>面向端侧 AI 的模型稀疏化与推理加速</strong>降低语音与语言模型的推理延迟和能耗</div>
     </li>
     <li>
       <i class="fas fa-headphones" aria-hidden="true"></i>
