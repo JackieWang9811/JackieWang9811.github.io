@@ -18,8 +18,6 @@ lang: zh-CN
 
 {% include phd-openings.html %}
 
-我仍在寻找**国内学术界和工业界的工作机会**。如有合适的岗位，欢迎[发邮件联系我](mailto:{{ site.author.email }})。
-
 我的研究关注类脑智能，尤其是面向端侧、轻量级、低功耗场景的神经网络模型，例如脉冲神经网络，以及它们在时序建模中的应用，包括语言认知、听觉认知和神经/语音信号解码。在字节跳动实习期间，我研究了大规模推荐系统中的序列建模问题。代表性项目包括 [CET-MAE](https://github.com/JackieWang9811/CET-MAE)、[S<sup>2</sup>M-Former](https://github.com/JackieWang9811/S2M-Former)、[SpikeSCR](https://github.com/JackieWang9811/SpikeSCR) 和 [SpikCommander](https://github.com/JackieWang9811/SCommander)。我也是 [Awesome Spiking Neural Networks](https://github.com/TheBrainLab/Awesome-Spiking-Neural-Networks)（<span data-github-stars="TheBrainLab/Awesome-Spiking-Neural-Networks">{{ site.data.profile_metrics.project_stars["TheBrainLab/Awesome-Spiking-Neural-Networks"] }}</span> stars）的发起人和第二贡献者。
 
 {% include publication-summary.html %}
