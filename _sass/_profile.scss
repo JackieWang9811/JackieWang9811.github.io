@@ -157,6 +157,30 @@
   font-variant-numeric: tabular-nums;
 }
 
+.journal-reviews {
+  container-type: inline-size;
+}
+
+.journal-reviews > div {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px 16px;
+  text-wrap: balance;
+}
+
+.journal-reviews > div + div {
+  border-top: 1px solid #e6ebef;
+  margin-top: 10px;
+  padding-top: 10px;
+}
+
+@container (max-width: 550px) {
+  .journal-reviews > div {
+    grid-template-columns: minmax(0, 1fr);
+    text-wrap: pretty;
+  }
+}
+
 .oss-project {
   padding-block: 18px;
 }

@@ -19,6 +19,8 @@ redirect_from:
 
 Hi! I'm **Jiaqi Wang**. You can call me Jackie, which sounds like Jiaqi. I'm a last-year Ph.D. student in Computer Science and Technology jointly affiliated with the [Harbin Institute of Technology (Shenzhen)](https://www.hitsz.edu.cn/) (HITSZ) and the [Pengcheng Laboratory](https://www.pcl.ac.cn/) (PCL), advised by Prof. [Zhiguo Zhang](https://scholar.google.com/citations?hl=en&user=DAtNH6EAAAAJ&view_op=list_works&sortby=pubdate) and Prof. [Zhengyu Ma](https://scholar.google.com/citations?hl=en&user=21SR930AAAAJ&view_op=list_works&sortby=pubdate).
 
+I'm currently looking for opportunities in **industry and academia**. [Get in touch](mailto:{{ site.author.email }}).
+
 {% include phd-openings.html %}
 
 My research focuses on brain-inspired intelligence, especially on-device, lightweight, and low-power neural models such as spiking neural networks, and their applications in temporal modeling, including language cognition, auditory cognition, and neural/speech signal decoding. During my internship at ByteDance, I worked on sequence modeling for large-scale recommender systems. Representative projects include [CET-MAE](https://github.com/JackieWang9811/CET-MAE), [S<sup>2</sup>M-Former](https://github.com/JackieWang9811/S2M-Former), [SpikeSCR](https://github.com/JackieWang9811/SpikeSCR), and [SpikCommander](https://github.com/JackieWang9811/SCommander). I also initiated [Awesome Spiking Neural Networks](https://github.com/TheBrainLab/Awesome-Spiking-Neural-Networks) (<span data-github-stars="TheBrainLab/Awesome-Spiking-Neural-Networks">{{ site.data.profile_metrics.project_stars["TheBrainLab/Awesome-Spiking-Neural-Networks"] }}</span> stars) and serve as its second contributor.
@@ -181,7 +183,7 @@ I received my M.Eng. degree in Control Science and Engineering from [Jilin Unive
   </div>
   <div>
     <dt>Selected Journal Reviews</dt>
-    <dd>IEEE&nbsp;TCSVT; IEEE&nbsp;TIM; IEEE&nbsp;TNSRE; Neurocomputing; Neuromorphic Computing and Engineering; Biomedical Signal Processing and Control.</dd>
+    {% include journal-reviews.html %}
   </div>
 </dl>
 
@@ -205,7 +207,7 @@ I received my M.Eng. degree in Control Science and Engineering from [Jilin Unive
     <img src="../images/logo_huawei.svg" alt="" width="40" height="40">
     <strong>Huawei ICT (Optic Line)</strong>
     <span class="profile-period">Jun 2022 – Aug 2022</span>
-    <span>AI Engineer Intern, 3D computer vision &amp; FTTR</span>
+    <span>Intern, 3D computer vision &amp; FTTR</span>
   </li>
 </ol>
 
