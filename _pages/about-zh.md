@@ -174,7 +174,7 @@ lang: zh-CN
 <dl class="profile-list service-list" aria-labelledby="academic-service" lang="zh-CN">
   <div>
     <dt>会议审稿</dt>
-    <dd>AAAI&nbsp;2027；NeurIPS&nbsp;2026；AAAI&nbsp;2026；ACL&nbsp;ARR&nbsp;2026/25（全年）；ICLR&nbsp;2026/25；ICME&nbsp;2026/25；ACM&nbsp;MM&nbsp;2026/24；ICASSP&nbsp;2026/23。</dd>
+    {% include conference-reviews.html %}
   </div>
   <div>
     <dt>期刊审稿</dt>

@@ -150,6 +150,13 @@
   color: #1e304b;
 }
 
+.conference-reviews {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+  font-variant-numeric: tabular-nums;
+}
+
 .oss-project {
   padding-block: 18px;
 }
