@@ -4,12 +4,11 @@ title: ""
 excerpt: "About me"
 author_profile: true
 lang: en
+body_class: profile-home
 redirect_from: 
   - /about/
   - /about.html
 ---
-
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
 <span id="about-me" class="anchor-target"></span>
 <nav class="language-switch" aria-label="Language switch">
@@ -251,17 +250,8 @@ Here are some moments and highlights of my journey:
 
 
 <style>
-/* 整体正文字体风格：优先使用 Inter，其次系统字体 */
-body, .page__content {
-  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
-               "Helvetica Neue", Arial, sans-serif;
-  font-size: 17px;
-  line-height: 1.7;
-}
-
 /* 二级标题样式：左侧 emoji，右侧浅灰分隔线 */
 .section-title {
-  font-size: 20px;
   font-weight: 600;
   margin-top: 32px;
   margin-bottom: 10px;

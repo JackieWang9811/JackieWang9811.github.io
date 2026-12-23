@@ -4,9 +4,8 @@ title: ""
 excerpt: "关于我"
 author_profile: true
 lang: zh-CN
+body_class: profile-home
 ---
-
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
 <span id="about-me" class="anchor-target"></span>
 <nav class="language-switch" aria-label="语言切换">
@@ -248,15 +247,7 @@ lang: zh-CN
 
 
 <style>
-body, .page__content {
-  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
-               "Helvetica Neue", Arial, sans-serif;
-  font-size: 17px;
-  line-height: 1.7;
-}
-
 .section-title {
-  font-size: 20px;
   font-weight: 600;
   margin-top: 32px;
   margin-bottom: 10px;

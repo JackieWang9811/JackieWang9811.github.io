@@ -1,3 +1,30 @@
+body.profile-home {
+  font-family: "Trebuchet MS", "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.profile-home .masthead__inner-wrap,
+.profile-home .sidebar {
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.profile-home .masthead__inner-wrap,
+.profile-home .sidebar .author__name,
+.profile-home .sidebar .author__urls-wrapper,
+.profile-home .sidebar h3,
+.profile-home .sidebar p,
+.profile-home .sidebar li,
+.profile-home .page__content h2,
+.profile-home .page__content h3 {
+  font-family: inherit;
+}
+
+.profile-home .section-title {
+  font-size: 21px;
+}
+
 .profile-notice {
   display: grid;
   grid-template-columns: 1em minmax(0, 1fr);
